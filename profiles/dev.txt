@@ -1,0 +1,12 @@
+# Perfil dev - edite ou crie novos arquivos .txt nesta pasta
+core
+architecture-code
+dev-misc
+frontend
+backend
+devops
+testing
+security
+ai
+data-analytics
+mobile-cli

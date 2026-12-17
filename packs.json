@@ -1,0 +1,85 @@
+{
+  "description": "Packs de skills do Kore. Cada chave e um diretorio em packs/; a ordem e a dos perfis.",
+  "packs": {
+    "core": {
+      "title": "Essenciais (originais)",
+      "description": "As 26 skills originais do Kore: revisão de código, testes, segurança, arquitetura, CI/CD, MCP e fluxo de trabalho."
+    },
+    "frontend": {
+      "title": "Frontend & UI",
+      "description": "Componentes, estado, CSS, responsividade, SEO, performance web, PWA e landing pages."
+    },
+    "backend": {
+      "title": "Backend & Dados",
+      "description": "APIs, bancos, cache, filas, autenticação, webhooks, pagamentos, e-mails e multi-tenant."
+    },
+    "devops": {
+      "title": "DevOps & Infra",
+      "description": "Docker, Kubernetes, Terraform, nginx, TLS, backup, monitoramento, deploy, releases e Git."
+    },
+    "testing": {
+      "title": "Testes & QA",
+      "description": "Planos de teste, contratos, carga, caos, fuzz, E2E, bug reports e triagem de flakes."
+    },
+    "security": {
+      "title": "Segurança & Privacidade",
+      "description": "STRIDE, segredos, LGPD, CSP, uploads, SSRF, sessões, SBOM e resposta a incidentes."
+    },
+    "ai": {
+      "title": "IA & LLMs",
+      "description": "Prompts, RAG, embeddings, guardrails, avaliação, custo, agentes, OCR e parsing de documentos."
+    },
+    "product": {
+      "title": "Produto & Projetos",
+      "description": "PRD, roadmap, MVP, discovery, OKR, métricas, riscos, kickoff e mudança de escopo."
+    },
+    "docs": {
+      "title": "Documentação & Escrita",
+      "description": "README, guias, tutoriais, propostas, e-mails, estilo, glossário e revisão de texto."
+    },
+    "design": {
+      "title": "Design & UX",
+      "description": "Pesquisa, fluxos, wireframes, tokens, tipografia, marca, crítica de design e handoff."
+    },
+    "mobile-cli": {
+      "title": "Mobile, Desktop & CLI",
+      "description": "Arquitetura de app, offline, lojas, push, Electron, CLI, extensões de navegador e atalhos."
+    },
+    "automation": {
+      "title": "Automação & Rotinas",
+      "description": "n8n, e-mail, agenda, planilhas, relatórios, scraping, RSS, watchlist de preços e organização de arquivos."
+    },
+    "business": {
+      "title": "Negócios & Operações",
+      "description": "Canvas, SWOT, mercado, funil de vendas, fornecedores, contratos, orçamento, caixa e KPIs."
+    },
+    "research": {
+      "title": "Pesquisa & Análise",
+      "description": "Literatura, verificação de fontes, citações, tech radar, comparação de ferramentas, spikes e aprendizado."
+    },
+    "career": {
+      "title": "Carreira & Produtividade",
+      "description": "Revisão semanal, planejamento diário, inbox zero, notas, metas, currículo, entrevista e negociação."
+    },
+    "dev-misc": {
+      "title": "Utilidades de Dev",
+      "description": "Regex, datas e fusos, encoding, JSON Schema, YAML, Markdown, Git, imagens, PDF, QR codes e mapas."
+    },
+    "data-analytics": {
+      "title": "Dados & Analytics",
+      "description": "Definição de KPI, coortes, funil, testes A/B, estatística, visualização, SQL, ETL e séries temporais."
+    },
+    "architecture-code": {
+      "title": "Arquitetura & Craft",
+      "description": "DDD, design de sistemas, escala, API gateway, transações, concorrência, estimativas e DevTools."
+    },
+    "personas": {
+      "title": "Personas & Conselho",
+      "description": "32 personas executivas fictícias com voz própria + a skill conselho-executivo para debates multi-persona."
+    },
+    "menocare": {
+      "title": "Menocare",
+      "description": "Takedown da marca Menocare: dossiê, denúncias e takedown em massa."
+    }
+  }
+}

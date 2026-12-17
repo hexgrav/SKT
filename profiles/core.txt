@@ -1,0 +1,2 @@
+# Perfil core - edite ou crie novos arquivos .txt nesta pasta
+core

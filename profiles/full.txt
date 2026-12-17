@@ -1,0 +1,21 @@
+# Perfil full - edite ou crie novos arquivos .txt nesta pasta
+core
+frontend
+backend
+devops
+testing
+security
+ai
+product
+docs
+design
+mobile-cli
+automation
+business
+research
+career
+dev-misc
+data-analytics
+architecture-code
+personas
+menocare

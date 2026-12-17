@@ -1,0 +1,9 @@
+# Perfil negocios - edite ou crie novos arquivos .txt nesta pasta
+core
+product
+business
+research
+docs
+design
+career
+automation
