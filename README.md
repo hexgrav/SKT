@@ -84,7 +84,6 @@ Sugestão: deixe o global enxuto (ex.: `core` ou `off`) e some por projeto os pa
 | `data-analytics` | Dados & Analytics | 18 |
 | `architecture-code` | Arquitetura & Craft | 14 |
 | `personas` | Personas & Conselho | 33 |
-| `menocare` | Menocare | 2 |
 
 Veja todas as skills com descrição em [CATALOG.md](CATALOG.md).
 
