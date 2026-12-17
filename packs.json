@@ -80,6 +80,166 @@
     "menocare": {
       "title": "Menocare",
       "description": "Takedown da marca Menocare: dossiê, denúncias e takedown em massa."
+    },
+    "cloud": {
+      "title": "Cloud (AWS/GCP/Azure)",
+      "description": "Arquitetura cloud, IAM, redes, serverless, containers gerenciados, custo e migração."
+    },
+    "databases": {
+      "title": "Bancos de Dados (Admin)",
+      "description": "Administração, replicação, backup, tuning, migrations grandes e operação de bancos."
+    },
+    "data-engineering": {
+      "title": "Engenharia de Dados",
+      "description": "Pipelines, lakehouse, streaming, orquestração, contratos de dados e ingestão."
+    },
+    "mlops": {
+      "title": "MLOps",
+      "description": "Treino, deploy, monitoramento de modelos, feature store e ciclo de vida de ML."
+    },
+    "sre": {
+      "title": "SRE & Confiabilidade",
+      "description": "SLO/SLI, error budget, on-call, capacidade, toil e resposta a incidentes."
+    },
+    "platform-eng": {
+      "title": "Engenharia de Plataforma",
+      "description": "Golden paths, IDP, developer experience, self-service e paved roads."
+    },
+    "networking": {
+      "title": "Redes & Infra",
+      "description": "DNS, CDN, VPN, firewall, load balancer, roteamento e zero trust."
+    },
+    "observability": {
+      "title": "Observabilidade",
+      "description": "Métricas, traces, logs, dashboards, alertas e instrumentação."
+    },
+    "messaging": {
+      "title": "Mensageria & Eventos",
+      "description": "Kafka, RabbitMQ, pub/sub, schemas, DLQ, ordering e exactly-once."
+    },
+    "identity-iam": {
+      "title": "Identidade & IAM",
+      "description": "SSO, OIDC, SAML, SCIM, MFA, provisionamento e governança de acesso."
+    },
+    "compliance": {
+      "title": "Compliance & Governança",
+      "description": "SOC2, ISO 27001, políticas, evidências, auditoria e gestão de risco."
+    },
+    "legal": {
+      "title": "Jurídico & Contratos",
+      "description": "Termos, política de privacidade, DPA, NDA e revisão contratual (não é parecer jurídico)."
+    },
+    "finance": {
+      "title": "Finanças & Controladoria",
+      "description": "DRE, conciliação, faturamento, cobrança, impostos e planejamento financeiro."
+    },
+    "sales": {
+      "title": "Vendas & CRM",
+      "description": "Pipeline, prospecção, proposta, forecast, CRM e playbook comercial."
+    },
+    "marketing": {
+      "title": "Marketing & Growth",
+      "description": "Campanhas, copy, canais, atribuição, CRO e growth loops."
+    },
+    "content": {
+      "title": "Conteúdo & Editorial",
+      "description": "Calendário editorial, pauta, produção, distribuição e reaproveitamento."
+    },
+    "support-cx": {
+      "title": "Suporte & CX",
+      "description": "Helpdesk, SLA, base de conhecimento, voz do cliente e qualidade de atendimento."
+    },
+    "hr": {
+      "title": "RH & Pessoas",
+      "description": "Recrutamento, onboarding, avaliação, feedback, cultura e políticas de pessoas."
+    },
+    "operations": {
+      "title": "Operações & Processos",
+      "description": "SOPs, compras, logística, qualidade, fornecedores e melhoria contínua."
+    },
+    "ecommerce": {
+      "title": "E-commerce",
+      "description": "Catálogo, checkout, frete, antifraude, conversão e pós-compra."
+    },
+    "payments": {
+      "title": "Pagamentos & Billing",
+      "description": "Assinaturas, billing, conciliação, chargeback, antifraude e meios de pagamento."
+    },
+    "education": {
+      "title": "Educação & Treinamento",
+      "description": "Cursos, trilhas, avaliação, LMS, materiais didáticos e onboarding."
+    },
+    "healthcare-ops": {
+      "title": "Operações em Saúde",
+      "description": "Agendamento, prontuário, fluxos de clínica e LGPD em saúde (não clínico)."
+    },
+    "real-estate": {
+      "title": "Imobiliário",
+      "description": "Captação, anúncio, visita, proposta, contrato e CRM imobiliário."
+    },
+    "logistics": {
+      "title": "Logística & Supply Chain",
+      "description": "Estoque, picking, transporte, rastreio, last mile e nível de serviço."
+    },
+    "media": {
+      "title": "Mídia & Audiovisual",
+      "description": "Roteiro, produção, edição, publicação, distribuição e direitos."
+    },
+    "i18n-l10n": {
+      "title": "Internacionalização & L10n",
+      "description": "Tradução, locale, formatos, glossários e fluxo de localização."
+    },
+    "accessibility": {
+      "title": "Acessibilidade (A11y)",
+      "description": "WCAG, auditoria, ARIA, testes com leitores de tela e inclusão digital."
+    },
+    "seo-growth": {
+      "title": "SEO & Crescimento Orgânico",
+      "description": "SEO técnico, on-page, conteúdo, links, SERP e medição."
+    },
+    "email-marketing": {
+      "title": "E-mail Marketing",
+      "description": "Entregabilidade, campanhas, segmentação, automações e métricas."
+    },
+    "social-media": {
+      "title": "Redes Sociais",
+      "description": "Calendário, copy, comunidade, crise, creators e métricas."
+    },
+    "community": {
+      "title": "Comunidade & DevRel",
+      "description": "Programa de comunidade, eventos, moderação, advocacy e feedback loop."
+    },
+    "no-code": {
+      "title": "No-code & Low-code",
+      "description": "Airtable, Notion, Zapier/Make, Apps Script e automações sem código."
+    },
+    "spreadsheets": {
+      "title": "Planilhas Avançadas",
+      "description": "Fórmulas, modelagem, dashboards, qualidade e automação em planilhas."
+    },
+    "open-source": {
+      "title": "Open Source",
+      "description": "Governança, contribuições, licenças, releases e comunidade de OSS."
+    },
+    "innovation": {
+      "title": "Inovação & P&D",
+      "description": "Discovery técnico, protótipos, experimentos, patentes e gestão de P&D."
+    },
+    "game-dev": {
+      "title": "Game Dev",
+      "description": "Game design, loops, economia, live ops, QA e publicação de jogos."
+    },
+    "embedded-iot": {
+      "title": "Embedded & IoT",
+      "description": "Firmware, dispositivos, conectividade, OTA, telemetria e segurança IoT."
+    },
+    "blockchain": {
+      "title": "Blockchain & Web3",
+      "description": "Smart contracts, wallets, segurança on-chain, tokens e auditoria."
+    },
+    "public-sector": {
+      "title": "Setor Público & GovTech",
+      "description": "Processos, licitações, transparência, serviços digitais e conformidade pública."
     }
   }
 }

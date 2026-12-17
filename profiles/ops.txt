@@ -1,0 +1,12 @@
+# Perfil ops - infraestrutura e confiabilidade
+core
+devops
+sre
+platform-eng
+networking
+observability
+cloud
+databases
+messaging
+identity-iam
+compliance

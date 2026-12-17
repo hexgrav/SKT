@@ -1,6 +1,6 @@
 # kore-skills
 
-Biblioteca pessoal de skills do OpenCode — **361 skills em 20 packs** e **20 agentes** (um por pack), versionada em Git.
+Biblioteca pessoal de skills do OpenCode — **1001 skills em 60 packs** e **60 agentes** (um por pack), versionada em Git.
 Cada pack é uma pasta em `packs/`; cada skill é um `SKILL.md` com frontmatter (`name` + `description`). Apenas os packs referenciados na chave `skills` do `opencode.json` são carregados na sessão — assim você escolhe o que entra no contexto. Cada pack tem também o seu agente em `agents/<pack>.md`.
 
 > As personas são fictícias e as skills não substituem profissionais especializados (advogado, médico, contador etc.).
@@ -10,8 +10,8 @@ Cada pack é uma pasta em `packs/`; cada skill é um `SKILL.md` com frontmatter 
 | Documento | O que traz |
 |---|---|
 | [docs/guia.md](docs/guia.md) | Guia completo: conceitos, como o OpenCode carrega skills e agentes, permissões, manutenção, teste seguro e solução de problemas |
-| [AGENTS.md](AGENTS.md) | Índice gerado dos 20 agentes: nome, pack, skills liberadas e quando usar |
-| [CATALOG.md](CATALOG.md) | Catálogo gerado das 361 skills com descrição, agrupadas por pack |
+| [AGENTS.md](AGENTS.md) | Índice gerado dos 60 agentes: nome, pack, skills liberadas e quando usar |
+| [CATALOG.md](CATALOG.md) | Catálogo gerado das 1001 skills com descrição, agrupadas por pack |
 | [CHANGELOG.md](CHANGELOG.md) | Histórico de versões |
 | [examples/opencode.projeto.jsonc](examples/opencode.projeto.jsonc) | Exemplo de config de projeto somando packs |
 
@@ -21,8 +21,8 @@ Requisitos: OpenCode V2 e Node (só para os scripts; sem dependências externas)
 
 ```
 kore-skills/
-  packs/<pack>/<skill-id>/SKILL.md   # 361 skills em 20 packs
-  agents/<pack>.md                   # 20 agentes (1 por pack, mode: all)
+  packs/<pack>/<skill-id>/SKILL.md   # 1001 skills em 60 packs
+  agents/<pack>.md                   # 60 agentes (1 por pack, mode: all)
   profiles/<perfil>.txt              # listas de packs (um por linha, # comenta)
   packs.json                         # título e descrição de cada pack
   docs/guia.md                       # guia completo
@@ -61,11 +61,14 @@ O script faz backup do `opencode.json` em `opencode.json.bak`, preserva o restan
 
 | Perfil | Packs | Skills |
 |---|---|---|
-| `full` | todos os 20 packs | 361 |
+| `full` | todos os 60 packs | 1001 |
 | `core` | só as 26 skills originais | 26 |
-| `dev` | core, frontend, backend, devops, testing, security, ai, dev-misc, data-analytics, architecture-code, mobile-cli | 221 |
+| `dev` | core, frontend, backend, devops, testing, security, ai, dev-misc, data-analytics, architecture-code, mobile-cli, cloud, databases, data-engineering, mlops, sre, platform-eng, networking, observability, messaging, identity-iam, open-source | 531 |
 | `personas` | core + personas e conselho | 59 |
-| `negocios` | core, product, business, research, docs, design, career, automation | 131 |
+| `negocios` | core, product, business, research, docs, design, career, automation, finance, sales, marketing, content, support-cx, hr, operations, legal, compliance | 262 |
+| `ops` | infra, cloud, redes, SRE, observabilidade, compliance | 194 |
+| `data` | dados, engenharia, ML, analytics, planilhas | 143 |
+| `growth` | marketing, SEO, social, e-mail, conteúdo, comunidade | 172 |
 
 Crie um perfil novo com um arquivo `profiles/nome.txt` listando os packs (um por linha).
 
@@ -79,7 +82,7 @@ O `use-skills` mantém `~/.config/opencode/agents/` em sincronia com a seleção
 - pack removido → o agente correspondente é apagado de lá (só os instalados pelo kore-skills, marcados no arquivo);
 - seus outros agentes (em `~/.config/opencode/agent/` ou `agents/` com outro nome) não são tocados.
 
-Na prática: com o perfil `dev` ativo, aparecem os 11 agentes dos packs de dev; com `full`, os 20. Para usar, escolha o agente na sessão (ex.: `frontend`) ou peça ao agente principal para delegar a um deles.
+Na prática: com o perfil `dev` ativo, aparecem os agentes dos packs de dev; com `full`, os 60. Para usar, escolha o agente na sessão (ex.: `frontend`) ou peça ao agente principal para delegar a um deles.
 
 Para editar um agente, mude os dados editoriais em `scripts/build-agents.mjs` (papel, foco, entregável, regras) e rode:
 
@@ -123,6 +126,47 @@ Veja também [examples/opencode.projeto.jsonc](examples/opencode.projeto.jsonc).
 | `data-analytics` | Dados & Analytics | 18 | `data-analytics` |
 | `architecture-code` | Arquitetura & Craft | 14 | `architecture-code` |
 | `personas` | Personas & Conselho | 33 | `personas` |
+| `menocare` | Menocare | 2 | `menocare` |
+| `cloud` | Cloud (AWS/GCP/Azure) | 16 | `cloud` |
+| `databases` | Bancos de Dados (Admin) | 16 | `databases` |
+| `data-engineering` | Engenharia de Dados | 16 | `data-engineering` |
+| `mlops` | MLOps | 16 | `mlops` |
+| `sre` | SRE & Confiabilidade | 16 | `sre` |
+| `platform-eng` | Engenharia de Plataforma | 16 | `platform-eng` |
+| `networking` | Redes & Infra | 16 | `networking` |
+| `observability` | Observabilidade | 16 | `observability` |
+| `messaging` | Mensageria & Eventos | 16 | `messaging` |
+| `identity-iam` | Identidade & IAM | 16 | `identity-iam` |
+| `compliance` | Compliance & Governança | 16 | `compliance` |
+| `legal` | Jurídico & Contratos | 16 | `legal` |
+| `finance` | Finanças & Controladoria | 16 | `finance` |
+| `sales` | Vendas & CRM | 16 | `sales` |
+| `marketing` | Marketing & Growth | 16 | `marketing` |
+| `content` | Conteúdo & Editorial | 16 | `content` |
+| `support-cx` | Suporte & CX | 16 | `support-cx` |
+| `hr` | RH & Pessoas | 16 | `hr` |
+| `operations` | Operações & Processos | 16 | `operations` |
+| `ecommerce` | E-commerce | 16 | `ecommerce` |
+| `payments` | Pagamentos & Billing | 16 | `payments` |
+| `education` | Educação & Treinamento | 16 | `education` |
+| `healthcare-ops` | Operações em Saúde | 16 | `healthcare-ops` |
+| `real-estate` | Imobiliário | 16 | `real-estate` |
+| `logistics` | Logística & Supply Chain | 16 | `logistics` |
+| `media` | Mídia & Audiovisual | 16 | `media` |
+| `i18n-l10n` | Internacionalização & L10n | 16 | `i18n-l10n` |
+| `accessibility` | Acessibilidade (A11y) | 16 | `accessibility` |
+| `seo-growth` | SEO & Crescimento Orgânico | 16 | `seo-growth` |
+| `email-marketing` | E-mail Marketing | 16 | `email-marketing` |
+| `social-media` | Redes Sociais | 16 | `social-media` |
+| `community` | Comunidade & DevRel | 16 | `community` |
+| `no-code` | No-code & Low-code | 16 | `no-code` |
+| `spreadsheets` | Planilhas Avançadas | 16 | `spreadsheets` |
+| `open-source` | Open Source | 16 | `open-source` |
+| `innovation` | Inovação & P&D | 16 | `innovation` |
+| `game-dev` | Game Dev | 16 | `game-dev` |
+| `embedded-iot` | Embedded & IoT | 16 | `embedded-iot` |
+| `blockchain` | Blockchain & Web3 | 16 | `blockchain` |
+| `public-sector` | Setor Público & GovTech | 16 | `public-sector` |
 
 O nome do agente é sempre o nome do pack (`agents/<pack>.md`). Veja todas as skills com descrição em [CATALOG.md](CATALOG.md).
 

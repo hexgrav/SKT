@@ -1,0 +1,9 @@
+# Perfil data - dados e ML
+core
+data-analytics
+data-engineering
+databases
+mlops
+ai
+observability
+spreadsheets

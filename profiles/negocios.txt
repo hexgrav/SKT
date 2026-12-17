@@ -1,4 +1,4 @@
-# Perfil negocios - edite ou crie novos arquivos .txt nesta pasta
+# Perfil negocios - negocio e operacoes
 core
 product
 business
@@ -7,3 +7,12 @@ docs
 design
 career
 automation
+finance
+sales
+marketing
+content
+support-cx
+hr
+operations
+legal
+compliance

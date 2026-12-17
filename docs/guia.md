@@ -4,8 +4,8 @@ Guia completo da biblioteca: conceitos, como o OpenCode carrega skills e agentes
 
 ## Visão geral
 
-- **361 skills** organizadas em **20 packs** (pastas em `packs/`).
-- **20 agentes**, um por pack (arquivos em `agents/`).
+- **1001 skills** organizadas em **60 packs** (pastas em `packs/`).
+- **60 agentes**, um por pack (arquivos em `agents/`).
 - **5 perfis** prontos em `profiles/`: `full`, `dev`, `core`, `personas`, `negocios`.
 - Tudo versionado em Git e publicado em https://github.com/hexgrav/SKT.
 
@@ -106,7 +106,7 @@ Opções:
 - **Como principal:** escolha o agente pelo nome do pack no seletor de agente (ex.: `frontend`, `backend`, `personas`).
 - **Como subagente:** peça ao agente principal para delegar (ex.: "chame o agente `backend` para revisar esta API").
 
-Com o perfil `full` os 20 agentes ficam disponíveis; com `dev`, os 11 de dev; com `off`, nenhum. A lista completa (nome, pack, skills liberadas, quando usar) está em [AGENTS.md](../AGENTS.md).
+Com o perfil `full` os 60 agentes ficam disponíveis; com `dev`, os agentes dos packs de engenharia/plataforma; com `off`, nenhum. A lista completa (nome, pack, skills liberadas, quando usar) está em [AGENTS.md](../AGENTS.md).
 
 ## Por projeto
 
@@ -126,9 +126,9 @@ Arquivo de exemplo: [examples/opencode.projeto.jsonc](../examples/opencode.proje
 
 ```text
 kore-skills/
-├─ packs/                              # 361 skills em 20 packs
+├─ packs/                              # 1001 skills em 60 packs
 │  └─ <pack>/<skill-id>/SKILL.md
-├─ agents/                             # 20 agentes, 1 por pack (gerados por build-agents.mjs)
+├─ agents/                             # 60 agentes, 1 por pack (gerados por build-agents.mjs)
 ├─ profiles/                           # full.txt, core.txt, dev.txt, personas.txt, negocios.txt
 ├─ docs/guia.md                        # este guia
 ├─ examples/opencode.projeto.jsonc     # exemplo de config de projeto

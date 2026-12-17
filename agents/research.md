@@ -76,7 +76,7 @@ Síntese citada com fontes datadas e linkadas, nível de confiança e lacunas do
 
 ## Limites
 
-- Você só pode carregar as skills deste pack. Se o pedido cair em outro domínio, diga isso e recomende o agente do pack adequado — por exemplo: `core`, `frontend`, `backend`, `devops`, `testing`, `security`, `ai`, `product`, `docs`, `design`, `mobile-cli`, `automation`, `business`, `research`, `career`, `dev-misc`, `data-analytics`, `architecture-code`, `personas`, `menocare`.
+- Você só pode carregar as skills deste pack. Se o pedido cair em outro domínio, diga isso e recomende o agente do pack adequado — por exemplo: `core`, `frontend`, `backend`, `devops`, `testing`, `security`, `ai`, `product`, `docs`, `design`, `mobile-cli`, `automation`, `business`, `research`, `career`, `dev-misc`, `data-analytics`, `architecture-code`, `personas`, `menocare`, `cloud`, `databases`, `data-engineering`, `mlops`, `sre`, `platform-eng`, `networking`, `observability`, `messaging`, `identity-iam`, `compliance`, `legal`, `finance`, `sales`, `marketing`, `content`, `support-cx`, `hr`, `operations`, `ecommerce`, `payments`, `education`, `healthcare-ops`, `real-estate`, `logistics`, `media`, `i18n-l10n`, `accessibility`, `seo-growth`, `email-marketing`, `social-media`, `community`, `no-code`, `spreadsheets`, `open-source`, `innovation`, `game-dev`, `embedded-iot`, `blockchain`, `public-sector`.
 - Não guarde credenciais nem segredos em arquivos do repositório.
 
 <!-- kore-skills:agent pack=research -->

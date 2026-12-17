@@ -2,7 +2,7 @@
 
 Gerado por `node scripts/build-catalog.mjs`. Não edite à mão.
 
-Total: **361 skills** em 20 packs.
+Total: **1001 skills** em 60 packs.
 
 ## Essenciais (originais) — `core` (26 skills)
 
@@ -544,3 +544,1003 @@ Agente: [`agents/menocare.md`](agents/menocare.md) — `mode: all`, carrega só 
 |---|---|
 | `menocare-brand-takedown` | Use para denunciar perfis/anúncios/sites falsos da marca Menocare: coletar evidência, preencher canais (Google Ads, Safe Browsing, plataformas), registrar status e gerar dossiê. |
 | `menocare-takedown-massa` | Use para denúncias em massa da marca Menocare: lotes de URLs, Safe Browsing sem login, RDAP/abuso host+registrador, dedupe, retomada, alerta de CAPTCHA e painel. |
+
+## Cloud (AWS/GCP/Azure) — `cloud` (16 skills)
+
+Arquitetura cloud, IAM, redes, serverless, containers gerenciados, custo e migração.
+
+Agente: [`agents/cloud.md`](agents/cloud.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `cloud-containers-managed` | Use ao rodar containers em ECS/Cloud Run/AKS: deploy, rede, escala e segredos. |
+| `cloud-cost-optimization` | Use ao reduzir custo cloud: rightsizing, reservas, storage, egress e anomalias. |
+| `cloud-disaster-recovery` | Use ao definir DR: RPO/RTO, backup, replicação e testes de failover. |
+| `cloud-hybrid-connectivity` | Use ao conectar on-prem e cloud: VPN, link dedicado, DNS e roteamento. |
+| `cloud-iam-least-privilege` | Use ao desenhar políticas IAM com menor privilégio e separação de funções. |
+| `cloud-incident-runbook` | Use ao criar runbooks de incidentes cloud: diagnóstico, mitigação e escalonamento. |
+| `cloud-landing-zone` | Use ao montar landing zone: contas, rede, identidade, logging e guardrails. |
+| `cloud-migration-plan` | Use ao planejar migração: inventário, estratégia 6R, ondas e cutover. |
+| `cloud-multi-account` | Use ao organizar múltiplas contas: estrutura, billing, guardrails e acesso. |
+| `cloud-network-design` | Use ao desenhar VPC/VNet, subnets, peering, NAT e conectividade híbrida. |
+| `cloud-observability-setup` | Use ao configurar métricas, logs e alarmes nativos do provedor cloud. |
+| `cloud-quotas-limits` | Use ao gerir quotas: inventário, alertas, pedidos de aumento e arquitetura. |
+| `cloud-security-baseline` | Use ao endurecer conta cloud: logging, encryption, guardrails e postura. |
+| `cloud-serverless-design` | Use ao projetar workloads serverless: funções, eventos, limites e observabilidade. |
+| `cloud-storage-lifecycle` | Use ao gerir storage: classes, lifecycle, versionamento e custos. |
+| `cloud-well-architected-review` | Use para revisar workload pelos pilares Well-Architected e gerar backlog. |
+
+## Bancos de Dados (Admin) — `databases` (16 skills)
+
+Administração, replicação, backup, tuning, migrations grandes e operação de bancos.
+
+Agente: [`agents/databases.md`](agents/databases.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `db-backup-restore` | Use ao definir backup de banco: política, PITR, criptografia e teste. |
+| `db-capacity-planning` | Use ao planejar capacidade: crescimento, IOPS, storage e conexões. |
+| `db-connection-pooling` | Use ao dimensionar pool de conexões e evitar exaustão. |
+| `db-data-archival` | Use ao arquivar dados frios para controlar custo e performance. |
+| `db-incident-response` | Use ao responder incidentes de banco: lock, lag, corrupção, falta de disco. |
+| `db-index-tuning` | Use ao criar/remover índices com base em queries reais e plano de execução. |
+| `db-multi-tenant` | Use ao modelar multi-tenancy: schema por tenant, coluna ou banco. |
+| `db-observability` | Use ao instrumentar banco: métricas, slow queries, locks e alertas. |
+| `db-partitioning` | Use ao particionar tabelas grandes por tempo/chave para escala e retenção. |
+| `db-query-performance` | Use ao otimizar SQL lento: plano, estatísticas, rewrite e paginação. |
+| `db-replication-setup` | Use ao configurar replicação: topologia, lag, failover e leitura. |
+| `db-schema-migration-safe` | Use ao executar migrations grandes sem downtime: expand/contract e rollback. |
+| `db-schema-review` | Use ao revisar schema: tipos, constraints, nomes e evolução. |
+| `db-security-hardening` | Use ao endurecer banco: acesso, criptografia, auditoria e rede. |
+| `db-seed-migration-data` | Use ao preparar dados de seed/migração com validação e reprodutibilidade. |
+| `db-zero-downtime-migration` | Use para migrar banco/versão sem indisponibilidade perceptível. |
+
+## Engenharia de Dados — `data-engineering` (16 skills)
+
+Pipelines, lakehouse, streaming, orquestração, contratos de dados e ingestão.
+
+Agente: [`agents/data-engineering.md`](agents/data-engineering.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `de-backfill-strategy` | Use ao reprocessar histórico com segurança e controle de custo. |
+| `de-batch-pipeline` | Use ao desenhar pipeline batch: ingestão, transformação, carga e schedule. |
+| `de-cdc-ingestion` | Use ao capturar mudanças de banco (CDC) para lake/warehouse. |
+| `de-cost-control` | Use ao controlar custo de compute/storage/scan em dados. |
+| `de-data-contracts` | Use ao definir contratos entre produtores e consumidores de dados. |
+| `de-data-lineage` | Use ao rastrear origem, transformações e impacto de dados. |
+| `de-data-quality` | Use ao definir testes de qualidade: frescor, volume, schema, regras. |
+| `de-deduplication` | Use ao remover duplicatas em ingestão batch/stream. |
+| `de-incremental-load` | Use ao carregar apenas deltas com watermark confiável. |
+| `de-lakehouse-modeling` | Use ao modelar bronze/silver/gold com formato e particionamento. |
+| `de-orchestration-dag` | Use ao orquestrar dependências, retries, SLAs e backfill. |
+| `de-parquet-optimization` | Use ao otimizar Parquet/Delta/Iceberg: tamanho, compactação, partições. |
+| `de-pii-handling` | Use ao tratar PII em ingestão: minimização, mascaramento e acesso. |
+| `de-scd-dimensions` | Use ao modelar slowly changing dimensions (tipo 1/2). |
+| `de-schema-evolution` | Use ao evoluir schemas sem quebrar consumidores. |
+| `de-streaming-pipeline` | Use ao projetar ingestão em streaming: eventos, latência, estado e exactly-once. |
+
+## MLOps — `mlops` (16 skills)
+
+Treino, deploy, monitoramento de modelos, feature store e ciclo de vida de ML.
+
+Agente: [`agents/mlops.md`](agents/mlops.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `ml-batch-inference` | Use ao rodar inferência em lote com custo e reprocesso. |
+| `ml-bias-fairness` | Use ao avaliar viés de modelo e mitigações. |
+| `ml-data-labeling` | Use ao planejar labeling: guia, qualidade e consenso. |
+| `ml-data-versioning` | Use ao versionar datasets para treino reprodutível. |
+| `ml-drift-detection` | Use ao detectar drift de dados/conceito e agir. |
+| `ml-experiment-tracking` | Use ao rastrear experimentos: params, métricas, artefatos. |
+| `ml-feature-engineering` | Use ao projetar features com leakage prevention e reuso. |
+| `ml-feature-store` | Use ao operar feature store: registro, serving e consistência. |
+| `ml-llmops` | Use ao operar LLMs em produção: versões, prompts, eval e custo. |
+| `ml-model-deploy` | Use ao servir modelo online/batch com rollback. |
+| `ml-model-evaluation` | Use ao avaliar modelo: métricas, fatias, viés e erro. |
+| `ml-model-monitoring` | Use ao monitorar drift, qualidade e performance em produção. |
+| `ml-model-registry` | Use ao versionar e promover modelos em registry. |
+| `ml-problem-framing` | Use ao decidir se ML é adequado e definir métrica de sucesso. |
+| `ml-retraining-strategy` | Use ao definir quando e como retreinar modelos. |
+| `ml-training-pipeline` | Use ao automatizar treino: dados, treino, avaliação, registro. |
+
+## SRE & Confiabilidade — `sre` (16 skills)
+
+SLO/SLI, error budget, on-call, capacidade, toil e resposta a incidentes.
+
+Agente: [`agents/sre.md`](agents/sre.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `sre-alert-design` | Use ao criar alertas acionáveis e de baixo ruído. |
+| `sre-capacity-planning` | Use ao projetar capacidade e headroom. |
+| `sre-dependency-risk` | Use ao mapear dependências críticas e modos de falha. |
+| `sre-error-budget-policy` | Use ao definir ações quando o error budget acaba. |
+| `sre-game-day` | Use ao testar falhas e resposta em exercício controlado. |
+| `sre-incident-management` | Use ao conduzir incidentes: papéis, comunicação e mitigação. |
+| `sre-load-shedding` | Use ao proteger sistema sob sobrecarga. |
+| `sre-maintenance-windows` | Use ao planejar manutenção com comunicação e risco controlado. |
+| `sre-multi-region` | Use ao projetar failover entre regiões. |
+| `sre-oncall-rotation` | Use ao desenhar on-call justo e sustentável. |
+| `sre-operational-readiness` | Use antes de colocar serviço em produção. |
+| `sre-postmortem` | Use ao documentar incidente com ações preventivas. |
+| `sre-release-safety` | Use ao reduzir risco de deploy com rollout progressivo. |
+| `sre-runbook-authoring` | Use ao escrever runbooks acionáveis para alertas. |
+| `sre-sli-slo` | Use ao definir SLIs/SLOs e error budget. |
+| `sre-toil-reduction` | Use ao identificar e eliminar trabalho operacional repetitivo. |
+
+## Engenharia de Plataforma — `platform-eng` (16 skills)
+
+Golden paths, IDP, developer experience, self-service e paved roads.
+
+Agente: [`agents/platform-eng.md`](agents/platform-eng.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `platform-adoption-metrics` | Use ao medir uso e sucesso da plataforma interna. |
+| `platform-api-standards` | Use ao definir convenções de APIs internas. |
+| `platform-ci-templates` | Use ao padronizar pipelines reutilizáveis. |
+| `platform-cost-guardrails` | Use ao aplicar limites e visibilidade de custo por time. |
+| `platform-developer-experience` | Use ao medir e melhorar DX: build, test, deploy, onboarding. |
+| `platform-docs-portal` | Use ao organizar docs e discoverability interna. |
+| `platform-env-provisioning` | Use ao criar ambientes efêmeros/preview. |
+| `platform-golden-path` | Use ao criar template padrão de serviço com CI/CD, observabilidade e segurança. |
+| `platform-idp-portal` | Use ao projetar catálogo/self-service para devs. |
+| `platform-migration-support` | Use ao migrar times para novos golden paths. |
+| `platform-observability-baseline` | Use ao padronizar logs/métricas/traces por default. |
+| `platform-paved-roads` | Use ao definir caminhos recomendados e suportados. |
+| `platform-scorecards` | Use ao medir maturidade de serviços (ownership, SLO, docs). |
+| `platform-secrets-platform` | Use ao oferecer gestão de segredos como serviço. |
+| `platform-self-service-infra` | Use ao oferecer provisionamento self-service com guardrails. |
+| `platform-service-template` | Use ao definir scaffold de novo serviço com padrões do time. |
+
+## Redes & Infra — `networking` (16 skills)
+
+DNS, CDN, VPN, firewall, load balancer, roteamento e zero trust.
+
+Agente: [`agents/networking.md`](agents/networking.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `net-bgp-routing` | Use ao revisar anúncios BGP, ASN e failover. |
+| `net-cdn-setup` | Use ao configurar CDN: cache, origem, TLS, invalidação. |
+| `net-ddos-protection` | Use ao planejar mitigação DDoS: WAF, rate limit, scrubbing. |
+| `net-dns-architecture` | Use ao desenhar zonas, records, TTL e resolução split-horizon. |
+| `net-firewall-rules` | Use ao definir regras de firewall por menor privilégio. |
+| `net-ip-planning` | Use ao planejar CIDRs, subnets e crescimento sem conflito. |
+| `net-latency-troubleshooting` | Use ao diagnosticar latência de rede: DNS, TLS, rota, congestionamento. |
+| `net-load-balancing` | Use ao configurar balanceamento L4/L7, health checks e sticky sessions. |
+| `net-mtls` | Use ao implementar mutual TLS e identidade de serviço. |
+| `net-nat-egress` | Use ao desenhar saída de rede, IPs estáticos e allowlists. |
+| `net-packet-capture` | Use ao capturar tráfego para diagnóstico (tcpdump/Wireshark). |
+| `net-proxy-reverse` | Use ao configurar proxy reverso, headers e timeouts. |
+| `net-segmentation` | Use ao segmentar rede por zonas e blast radius. |
+| `net-service-mesh` | Use ao avaliar/adotar service mesh: tráfego, mTLS, observabilidade. |
+| `net-vpn-design` | Use ao projetar VPN site-to-site ou remote access. |
+| `net-zero-trust` | Use ao aplicar zero trust: identidade, device, rede, aplicação. |
+
+## Observabilidade — `observability` (16 skills)
+
+Métricas, traces, logs, dashboards, alertas e instrumentação.
+
+Agente: [`agents/observability.md`](agents/observability.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `obs-alerting-rules` | Use ao criar alertas acionáveis com thresholds e runbooks. |
+| `obs-anomaly-detection` | Use ao detectar anomalias em métricas e séries. |
+| `obs-apm-setup` | Use ao configurar APM e transações. |
+| `obs-cost-telemetry` | Use ao reduzir custo de logs/métricas/traces. |
+| `obs-dashboards` | Use ao criar dashboards por jornada e SLO. |
+| `obs-distributed-tracing` | Use ao instrumentar traces, spans e contexto de propagação. |
+| `obs-golden-signals` | Use ao definir latência, tráfego, erros e saturação por serviço. |
+| `obs-incident-debug` | Use ao correlacionar métricas/logs/traces em incidente. |
+| `obs-instrumentation-plan` | Use ao definir o que medir em um serviço (métricas, logs, traces). |
+| `obs-log-pipeline` | Use ao coletar, parsear, enriquecer e rotear logs. |
+| `obs-metrics-design` | Use ao nomear e rotular métricas (Prometheus/OTel). |
+| `obs-oncall-dashboard` | Use ao montar visão de plantão com estado e links. |
+| `obs-rum` | Use ao medir experiência real de usuário. |
+| `obs-slo-monitoring` | Use ao monitorar burn rate e error budget. |
+| `obs-structured-logging` | Use ao padronizar logs com campos, correlação e níveis. |
+| `obs-synthetic-monitoring` | Use ao criar probes/checks sintéticos de jornada. |
+
+## Mensageria & Eventos — `messaging` (16 skills)
+
+Kafka, RabbitMQ, pub/sub, schemas, DLQ, ordering e exactly-once.
+
+Agente: [`agents/messaging.md`](agents/messaging.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `msg-backpressure` | Use ao lidar com pico e proteger consumidores. |
+| `msg-consumer-lag` | Use ao monitorar lag e throughput de consumidores. |
+| `msg-dead-letter` | Use ao tratar mensagens falhas com DLQ e reprocesso. |
+| `msg-event-catalog` | Use ao documentar eventos, produtores e consumidores. |
+| `msg-event-schema` | Use ao definir contrato de evento: nome, payload, versão, semântica. |
+| `msg-event-versioning` | Use ao evoluir eventos sem quebrar consumidores. |
+| `msg-exactly-once` | Use ao escolher at-most/at-least/exactly-once e mecanismos. |
+| `msg-idempotent-consumer` | Use ao implementar consumo idempotente e dedupe. |
+| `msg-kafka-operations` | Use ao operar Kafka: partições, retenção, rebalance. |
+| `msg-ordering` | Use ao garantir ordem por chave e lidar com paralelismo. |
+| `msg-outbox-pattern` | Use ao publicar eventos de forma transacional. |
+| `msg-replay-reprocess` | Use ao reprocessar eventos com segurança. |
+| `msg-retry-backoff` | Use ao definir retries, backoff e limites. |
+| `msg-saga-orchestration` | Use ao coordenar transações distribuídas por eventos. |
+| `msg-schema-registry` | Use ao governar schemas e compatibilidade. |
+| `msg-topic-design` | Use ao modelar tópicos, chaves e partições. |
+
+## Identidade & IAM — `identity-iam` (16 skills)
+
+SSO, OIDC, SAML, SCIM, MFA, provisionamento e governança de acesso.
+
+Agente: [`agents/identity-iam.md`](agents/identity-iam.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `iam-access-review` | Use ao conduzir revisão periódica de acessos. |
+| `iam-api-auth` | Use ao proteger APIs com tokens, scopes e rotação. |
+| `iam-audit-logging` | Use ao registrar eventos de autenticação/autorização. |
+| `iam-b2c-identity` | Use ao desenhar login/signup B2C seguro. |
+| `iam-break-glass` | Use ao criar acesso de emergência controlado. |
+| `iam-jml-process` | Use ao definir ciclo de vida de acesso. |
+| `iam-least-privilege` | Use ao revisar acessos e reduzir privilégios. |
+| `iam-mfa-rollout` | Use ao implantar MFA com adoção e recuperação. |
+| `iam-oidc-sso` | Use ao integrar login SSO via OIDC/OAuth2. |
+| `iam-password-policy` | Use ao definir política de senha e recuperação. |
+| `iam-privileged-access` | Use ao controlar e auditar acesso admin. |
+| `iam-rbac-design` | Use ao modelar papéis, permissões e herança. |
+| `iam-saml-sso` | Use ao integrar SSO SAML enterprise. |
+| `iam-scim-provisioning` | Use ao automatizar alta/baixa de usuários. |
+| `iam-service-accounts` | Use ao gerir identidades de máquina e rotação. |
+| `iam-tenant-isolation` | Use ao garantir isolamento de identidade em multi-tenant. |
+
+## Compliance & Governança — `compliance` (16 skills)
+
+SOC2, ISO 27001, políticas, evidências, auditoria e gestão de risco.
+
+Agente: [`agents/compliance.md`](agents/compliance.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `comp-access-control-audit` | Use ao auditar acessos e segregação de funções. |
+| `comp-asset-inventory` | Use ao manter inventário de ativos e donos. |
+| `comp-audit-response` | Use ao responder pedidos de auditoria com evidências. |
+| `comp-bcp-dr` | Use ao documentar continuidade e testes. |
+| `comp-change-management` | Use ao evidenciar controle de mudanças. |
+| `comp-data-classification` | Use ao classificar dados por sensibilidade. |
+| `comp-evidence-collection` | Use ao organizar evidências de controles. |
+| `comp-gap-analysis` | Use ao avaliar lacunas contra framework. |
+| `comp-incident-comms` | Use ao comunicar incidentes a clientes/reguladores. |
+| `comp-iso27001-controls` | Use ao mapear controles e SoA ISO 27001. |
+| `comp-policy-authoring` | Use ao escrever políticas internas claras e auditáveis. |
+| `comp-privacy-program` | Use ao estruturar governança de privacidade. |
+| `comp-risk-register` | Use ao manter matriz de riscos e tratamento. |
+| `comp-security-training` | Use ao planejar awareness e treinamento. |
+| `comp-soc2-readiness` | Use ao preparar controles e evidências para SOC 2. |
+| `comp-vendor-risk` | Use ao avaliar segurança/compliance de terceiros. |
+
+## Jurídico & Contratos — `legal` (16 skills)
+
+Termos, política de privacidade, DPA, NDA e revisão contratual (não é parecer jurídico).
+
+Agente: [`agents/legal.md`](agents/legal.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `legal-compliance-clauses` | Use ao revisar anticorrupção, sanções, conduta. |
+| `legal-contract-review` | Use ao revisar contrato: riscos, lacunas e pontos de negociação. |
+| `legal-cookie-policy` | Use ao estruturar política de cookies/consentimento. |
+| `legal-data-retention` | Use ao alinhar retenção/exclusão de dados. |
+| `legal-dpa` | Use ao revisar cláusulas de tratamento de dados. |
+| `legal-ip-clauses` | Use ao revisar propriedade intelectual e licença. |
+| `legal-liability-cap` | Use ao analisar limite de responsabilidade e indenização. |
+| `legal-nda` | Use ao analisar ou redigir NDA equilibrado. |
+| `legal-open-source-license` | Use ao avaliar licenças OSS (visão operacional). |
+| `legal-playbook` | Use ao criar posições padrão de negociação. |
+| `legal-privacy-policy` | Use ao estruturar política de privacidade (com validação jurídica). |
+| `legal-signature-flow` | Use ao organizar aprovação e assinatura de contratos. |
+| `legal-sla-clauses` | Use ao definir SLA, créditos e remédios. |
+| `legal-termination` | Use ao revisar rescisão, aviso e transição. |
+| `legal-terms-of-service` | Use ao estruturar termos de serviço. |
+| `legal-vendor-contract` | Use ao negociar contrato de fornecedor. |
+
+## Finanças & Controladoria — `finance` (16 skills)
+
+DRE, conciliação, faturamento, cobrança, impostos e planejamento financeiro.
+
+Agente: [`agents/finance.md`](agents/finance.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `fin-accounts-payable` | Use ao organizar pagamentos, aprovação e prazo. |
+| `fin-accounts-receivable` | Use ao gerir cobrança, aging e inadimplência. |
+| `fin-budget-vs-actual` | Use ao analisar variações de orçamento. |
+| `fin-cashflow-forecast` | Use ao projetar fluxo de caixa semanal/mensal. |
+| `fin-collections-playbook` | Use ao criar régua de cobrança e comunicação. |
+| `fin-cost-allocation` | Use ao alocar custos por produto/time/cliente. |
+| `fin-dre-analysis` | Use ao analisar DRE: receita, custo, margem e variação. |
+| `fin-expense-policy` | Use ao definir regras de reembolso e despesas. |
+| `fin-financial-model` | Use ao construir modelo de 3 demonstrativos. |
+| `fin-fundraising-metrics` | Use ao preparar métricas e narrativa financeira. |
+| `fin-invoicing-process` | Use ao desenhar faturamento e notas. |
+| `fin-kpi-dashboard` | Use ao definir dashboard financeiro. |
+| `fin-pricing-margin` | Use ao calcular margem, markup e ponto de equilíbrio. |
+| `fin-reconciliation` | Use ao conciliar pagamentos, banco e ERP. |
+| `fin-tax-calendar` | Use ao organizar calendário fiscal/obrigações (operacional). |
+| `fin-unit-economics` | Use ao calcular CAC, LTV, payback e contribuição. |
+
+## Vendas & CRM — `sales` (16 skills)
+
+Pipeline, prospecção, proposta, forecast, CRM e playbook comercial.
+
+Agente: [`agents/sales.md`](agents/sales.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `sales-crm-hygiene` | Use ao manter dados do CRM confiáveis. |
+| `sales-demo-script` | Use ao montar demo orientada a dor e valor. |
+| `sales-discovery-call` | Use ao conduzir discovery com perguntas e critérios. |
+| `sales-follow-up` | Use ao escrever follow-ups que avançam o deal. |
+| `sales-forecast` | Use ao projetar forecast por estágio e confiança. |
+| `sales-handoff-cs` | Use ao transferir cliente fechado para pós-venda. |
+| `sales-icp-definition` | Use ao definir perfil de cliente ideal e critérios. |
+| `sales-negotiation` | Use ao planejar concessões e âncoras. |
+| `sales-objection-handling` | Use ao responder objeções comuns. |
+| `sales-pipeline-review` | Use ao revisar pipeline, riscos e próximos passos. |
+| `sales-playbook` | Use ao documentar processo comercial. |
+| `sales-proposal` | Use ao estruturar proposta com escopo, preço e ROI. |
+| `sales-prospecting-cadence` | Use ao criar sequência multicanal de prospecção. |
+| `sales-qualification` | Use ao qualificar oportunidades com método. |
+| `sales-territory-plan` | Use ao dividir contas e metas por território. |
+| `sales-win-loss` | Use ao analisar motivos de ganho/perda. |
+
+## Marketing & Growth — `marketing` (16 skills)
+
+Campanhas, copy, canais, atribuição, CRO e growth loops.
+
+Agente: [`agents/marketing.md`](agents/marketing.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `mkt-ab-test` | Use ao planejar experimento de marketing. |
+| `mkt-analytics-report` | Use ao montar relatório de performance. |
+| `mkt-brand-voice` | Use ao definir tom e voz. |
+| `mkt-cac-roi` | Use ao medir CAC, ROI e payback por canal. |
+| `mkt-campaign-plan` | Use ao planejar campanha com objetivo, canal e orçamento. |
+| `mkt-competitive-messaging` | Use ao posicionar contra alternativas. |
+| `mkt-content-offer` | Use ao criar lead magnet/oferta. |
+| `mkt-copy-ads` | Use ao escrever anúncios para canais pagos. |
+| `mkt-funnel-cro` | Use ao otimizar conversão do funil. |
+| `mkt-influencer-brief` | Use ao criar briefing para creator/influenciador. |
+| `mkt-landing-page` | Use ao estruturar LP com oferta e prova. |
+| `mkt-persona` | Use ao definir persona com dores e gatilhos. |
+| `mkt-positioning` | Use ao definir posicionamento e mensagem. |
+| `mkt-product-launch` | Use ao planejar go-to-market e lançamento. |
+| `mkt-retention-campaign` | Use ao criar campanha para base ativa/churn. |
+| `mkt-utm-tracking` | Use ao padronizar UTMs e atribuição. |
+
+## Conteúdo & Editorial — `content` (16 skills)
+
+Calendário editorial, pauta, produção, distribuição e reaproveitamento.
+
+Agente: [`agents/content.md`](agents/content.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `content-audit` | Use ao auditar base de conteúdo e decidir atualizar/remover. |
+| `content-brief` | Use ao criar briefing para redator/designer. |
+| `content-briefing-visual` | Use ao orientar peças visuais. |
+| `content-calendar` | Use ao planejar calendário com canais e cadência. |
+| `content-case-study` | Use ao escrever case de cliente. |
+| `content-distribution` | Use ao planejar canais e promoção. |
+| `content-governance` | Use ao definir fluxo de aprovação e donos. |
+| `content-headline` | Use ao criar títulos com clareza e CTR. |
+| `content-metrics` | Use ao medir performance editorial. |
+| `content-newsletter` | Use ao planejar edição de newsletter. |
+| `content-repurpose` | Use ao transformar uma peça em múltiplos formatos. |
+| `content-script-video` | Use ao roteirizar vídeo curto/longo. |
+| `content-seo-article` | Use ao planejar e escrever artigo orientado a busca. |
+| `content-strategy` | Use ao definir pilares, público e objetivos de conteúdo. |
+| `content-style-voice` | Use ao definir guia de voz para conteúdo. |
+| `content-ugc` | Use ao planejar coleta e uso de UGC. |
+
+## Suporte & CX — `support-cx` (16 skills)
+
+Helpdesk, SLA, base de conhecimento, voz do cliente e qualidade de atendimento.
+
+Agente: [`agents/support-cx.md`](agents/support-cx.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `cx-chatbot-handoff` | Use ao desenhar passagem de bot para humano. |
+| `cx-churn-signals` | Use ao identificar risco de churn e agir. |
+| `cx-crisis-response` | Use ao responder incidente de atendimento em massa. |
+| `cx-csat-nps` | Use ao medir satisfação e fechar loop. |
+| `cx-customer-health` | Use ao definir score de saúde do cliente. |
+| `cx-escalation` | Use ao definir matriz de escalonamento. |
+| `cx-help-center-ia` | Use ao estruturar central de ajuda. |
+| `cx-knowledge-base` | Use ao criar/organizar artigos de ajuda. |
+| `cx-macros` | Use ao criar respostas padrão com qualidade. |
+| `cx-onboarding-customer` | Use ao desenhar onboarding pós-venda. |
+| `cx-quality-review` | Use ao avaliar qualidade de respostas. |
+| `cx-refund-policy` | Use ao definir política clara de reembolso. |
+| `cx-sla-design` | Use ao definir SLAs por canal/prioridade. |
+| `cx-support-metrics` | Use ao definir dashboard de suporte. |
+| `cx-ticket-triage` | Use ao classificar e priorizar tickets. |
+| `cx-voice-of-customer` | Use ao consolidar feedback em insights. |
+
+## RH & Pessoas — `hr` (16 skills)
+
+Recrutamento, onboarding, avaliação, feedback, cultura e políticas de pessoas.
+
+Agente: [`agents/hr.md`](agents/hr.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `hr-competency-matrix` | Use ao definir competências por nível. |
+| `hr-conflict-mediation` | Use ao estruturar conversa de mediação. |
+| `hr-engagement-survey` | Use ao rodar pesquisa de clima/engajamento. |
+| `hr-feedback` | Use ao dar feedback claro e acionável. |
+| `hr-headcount-plan` | Use ao planejar contratações e capacidade. |
+| `hr-internal-comms` | Use ao comunicar mudanças internas. |
+| `hr-interview-structured` | Use ao criar roteiro e rubrica de entrevista. |
+| `hr-job-description` | Use ao escrever vaga clara e inclusiva. |
+| `hr-offboarding` | Use ao conduzir desligamento respeitoso e seguro. |
+| `hr-offer-letter` | Use ao estruturar proposta/offer. |
+| `hr-onboarding-306090` | Use ao planejar onboarding de novo colaborador. |
+| `hr-one-on-one` | Use ao estruturar reuniões 1:1 eficazes. |
+| `hr-pdi` | Use ao criar plano de desenvolvimento individual. |
+| `hr-people-policy` | Use ao redigir política interna de pessoas. |
+| `hr-performance-review` | Use ao conduzir ciclo de avaliação. |
+| `hr-sourcing` | Use ao planejar estratégia de sourcing. |
+
+## Operações & Processos — `operations` (16 skills)
+
+SOPs, compras, logística, qualidade, fornecedores e melhoria contínua.
+
+Agente: [`agents/operations.md`](agents/operations.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `ops-business-continuity` | Use ao planejar continuidade operacional. |
+| `ops-capacity-planning` | Use ao planejar capacidade operacional. |
+| `ops-continuous-improvement` | Use ao rodar ciclo PDCA/Kaizen. |
+| `ops-handover` | Use ao estruturar passagem de turno/responsabilidade. |
+| `ops-incident-ops` | Use ao responder falha operacional. |
+| `ops-inventory-basics` | Use ao organizar estoque e contagem. |
+| `ops-kpi-ops` | Use ao definir indicadores de operação. |
+| `ops-nonconformity` | Use ao tratar não-conformidade e ação corretiva. |
+| `ops-process-mapping` | Use ao mapear processo as-is/to-be. |
+| `ops-procurement` | Use ao conduzir processo de compra. |
+| `ops-quality-control` | Use ao definir inspeção e critérios de qualidade. |
+| `ops-queue-management` | Use ao gerir filas e priorização. |
+| `ops-rfp-rfq` | Use ao criar pedido de proposta/cotação. |
+| `ops-sla-internal` | Use ao definir SLA entre áreas. |
+| `ops-sop` | Use ao escrever procedimento operacional padrão. |
+| `ops-vendor-management` | Use ao gerir fornecedores e QBRs. |
+
+## E-commerce — `ecommerce` (16 skills)
+
+Catálogo, checkout, frete, antifraude, conversão e pós-compra.
+
+Agente: [`agents/ecommerce.md`](agents/ecommerce.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `ecom-cart-abandonment` | Use ao criar recuperação de carrinho. |
+| `ecom-catalog-management` | Use ao organizar catálogo, atributos e categorias. |
+| `ecom-checkout-optimization` | Use ao reduzir abandono de checkout. |
+| `ecom-cro-audit` | Use ao auditar funil da loja. |
+| `ecom-fraud-prevention` | Use ao definir regras antifraude. |
+| `ecom-inventory-sync` | Use ao evitar venda sem estoque. |
+| `ecom-marketplace-ops` | Use ao operar anúncios em marketplaces. |
+| `ecom-post-purchase` | Use ao desenhar comunicação pós-compra. |
+| `ecom-pricing-promo` | Use ao planejar promoções sem destruir margem. |
+| `ecom-product-page` | Use ao otimizar PDP para conversão. |
+| `ecom-returns` | Use ao definir política de trocas. |
+| `ecom-reviews-ugc` | Use ao coletar reviews e UGC. |
+| `ecom-search-merch` | Use ao otimizar busca interna e vitrine. |
+| `ecom-seasonal-campaign` | Use ao planejar Black Friday/sazonal. |
+| `ecom-shipping-policy` | Use ao definir regras de frete e prazo. |
+| `ecom-subscription-box` | Use ao desenhar oferta recorrente. |
+
+## Pagamentos & Billing — `payments` (16 skills)
+
+Assinaturas, billing, conciliação, chargeback, antifraude e meios de pagamento.
+
+Agente: [`agents/payments.md`](agents/payments.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `pay-anti-fraud` | Use ao definir regras e revisão de risco. |
+| `pay-chargeback` | Use ao prevenir e responder chargebacks. |
+| `pay-dunning` | Use ao recuperar pagamentos falhos. |
+| `pay-failed-payment-ux` | Use ao desenhar mensagens e recuperação. |
+| `pay-invoicing` | Use ao emitir cobranças/faturas. |
+| `pay-ledger` | Use ao modelar ledger e rastreabilidade. |
+| `pay-metrics` | Use ao medir aprovação, chargeback, churn involuntário. |
+| `pay-payment-flow` | Use ao desenhar fluxo de autorização/captura. |
+| `pay-payment-methods` | Use ao escolher e priorizar meios (Pix, cartão, boleto). |
+| `pay-pci-basics` | Use ao reduzir escopo PCI e proteger dados de cartão. |
+| `pay-pricing-billing` | Use ao definir planos, proration e upgrade/downgrade. |
+| `pay-reconciliation` | Use ao conciliar gateway, banco e ERP. |
+| `pay-refunds` | Use ao desenhar fluxo de reembolso. |
+| `pay-split-payout` | Use ao desenhar split de pagamentos. |
+| `pay-subscription-billing` | Use ao desenhar cobrança recorrente. |
+| `pay-webhooks` | Use ao tratar webhooks com idempotência. |
+
+## Educação & Treinamento — `education` (16 skills)
+
+Cursos, trilhas, avaliação, LMS, materiais didáticos e onboarding.
+
+Agente: [`agents/education.md`](agents/education.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `edu-accessibility-learning` | Use ao tornar material acessível. |
+| `edu-assessment` | Use ao criar avaliação alinhada a objetivos. |
+| `edu-certification` | Use ao definir critérios de certificação. |
+| `edu-content-update` | Use ao revisar material desatualizado. |
+| `edu-course-outline` | Use ao montar trilha e módulos. |
+| `edu-engagement` | Use ao aumentar conclusão e participação. |
+| `edu-feedback-learning` | Use ao dar feedback formativo. |
+| `edu-instructional-design` | Use ao desenhar experiência de aprendizagem. |
+| `edu-learning-analytics` | Use ao medir aprendizagem e conclusão. |
+| `edu-learning-objectives` | Use ao definir objetivos mensuráveis. |
+| `edu-lesson-plan` | Use ao planejar aula com prática e checagem. |
+| `edu-lms-setup` | Use ao organizar curso em LMS. |
+| `edu-microlearning` | Use ao criar pílulas de aprendizagem. |
+| `edu-onboarding-learning` | Use ao desenhar jornada inicial do aluno. |
+| `edu-rubric` | Use ao criar rubrica de correção. |
+| `edu-training-corporate` | Use ao criar treinamento interno. |
+
+## Operações em Saúde — `healthcare-ops` (16 skills)
+
+Agendamento, prontuário, fluxos de clínica e LGPD em saúde (não clínico).
+
+Agente: [`agents/healthcare-ops.md`](agents/healthcare-ops.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `health-billing-ops` | Use ao organizar faturamento e convênio (operacional). |
+| `health-clinic-kpis` | Use ao medir operação clínica. |
+| `health-consent` | Use ao organizar consentimentos e registros. |
+| `health-incident-privacy` | Use ao responder incidente com dados de saúde. |
+| `health-inventory-clinic` | Use ao controlar insumos e validade. |
+| `health-lgpd` | Use ao tratar dados sensíveis de saúde. |
+| `health-no-show` | Use ao reduzir faltas com lembretes e política. |
+| `health-patient-comms` | Use ao criar mensagens claras e empáticas. |
+| `health-patient-flow` | Use ao desenhar fluxo de atendimento. |
+| `health-patient-intake` | Use ao estruturar coleta de dados na chegada. |
+| `health-quality-safety` | Use ao estruturar rotinas de qualidade não-clínicas. |
+| `health-queue-management` | Use ao gerir fila de espera. |
+| `health-records-access` | Use ao definir acesso por papel e auditoria. |
+| `health-scheduling` | Use ao otimizar agendamento e confirmação. |
+| `health-sop-clinic` | Use ao padronizar rotinas administrativas. |
+| `health-telehealth-ops` | Use ao organizar fluxo de teleconsulta. |
+
+## Imobiliário — `real-estate` (16 skills)
+
+Captação, anúncio, visita, proposta, contrato e CRM imobiliário.
+
+Agente: [`agents/real-estate.md`](agents/real-estate.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `re-contract-ops` | Use ao acompanhar contrato até assinatura. |
+| `re-crm-pipeline` | Use ao gerir funil no CRM. |
+| `re-document-checklist` | Use ao listar documentos para fechamento. |
+| `re-lead-qualification` | Use ao qualificar interessados. |
+| `re-listing` | Use ao criar anúncio claro e atrativo. |
+| `re-maintenance` | Use ao gerir chamados de manutenção. |
+| `re-market-analysis` | Use ao comparar imóveis e preço. |
+| `re-metrics` | Use ao medir conversão e ciclo. |
+| `re-negotiation` | Use ao conduzir negociação com critérios. |
+| `re-onboarding-tenant` | Use ao receber novo inquilino. |
+| `re-open-house` | Use ao planejar evento de visita. |
+| `re-owner-relation` | Use ao gerir comunicação com proprietário. |
+| `re-photography-brief` | Use ao orientar fotos do imóvel. |
+| `re-proposal` | Use ao estruturar proposta. |
+| `re-rent-collection` | Use ao estruturar cobrança e inadimplência. |
+| `re-visit-script` | Use ao conduzir visita e coleta de feedback. |
+
+## Logística & Supply Chain — `logistics` (16 skills)
+
+Estoque, picking, transporte, rastreio, last mile e nível de serviço.
+
+Agente: [`agents/logistics.md`](agents/logistics.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `log-cold-chain` | Use ao controlar temperatura em transporte/estoque. |
+| `log-demand-planning` | Use ao prever demanda para operação. |
+| `log-freight-cost` | Use ao analisar e reduzir custo. |
+| `log-incident-delivery` | Use ao tratar atraso/extravios. |
+| `log-inventory-planning` | Use ao definir níveis e reposição. |
+| `log-last-mile` | Use ao melhorar entrega final. |
+| `log-otif` | Use ao medir OTIF e causas. |
+| `log-picking-packing` | Use ao otimizar separação e embalagem. |
+| `log-returns-reverse` | Use ao gerir devoluções. |
+| `log-route-optimization` | Use ao otimizar rotas. |
+| `log-shipping` | Use ao organizar despacho e transportadoras. |
+| `log-sla-carrier` | Use ao definir e cobrar SLA. |
+| `log-stock-count` | Use ao planejar contagem cíclica. |
+| `log-supplier-inbound` | Use ao gerir recebimento. |
+| `log-tracking-comms` | Use ao comunicar status de entrega. |
+| `log-warehouse-layout` | Use ao organizar posições e fluxo. |
+
+## Mídia & Audiovisual — `media` (16 skills)
+
+Roteiro, produção, edição, publicação, distribuição e direitos.
+
+Agente: [`agents/media.md`](agents/media.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `media-asset-management` | Use ao organizar arquivos e versões. |
+| `media-brief` | Use ao definir briefing de peça audiovisual. |
+| `media-distribution` | Use ao distribuir em múltiplos canais. |
+| `media-editing-workflow` | Use ao organizar edição e versões. |
+| `media-live` | Use ao planejar transmissão ao vivo. |
+| `media-metrics` | Use ao medir retenção e alcance. |
+| `media-podcast` | Use ao planejar e publicar podcast. |
+| `media-preproduction` | Use ao preparar gravação (locação, equipe, equipamentos). |
+| `media-publishing` | Use ao publicar com metadata e SEO de vídeo. |
+| `media-recording-checklist` | Use no dia de gravação. |
+| `media-rights` | Use ao gerir autorização de uso. |
+| `media-script` | Use ao escrever roteiro com estrutura e timing. |
+| `media-shot-list` | Use ao listar tomadas necessárias. |
+| `media-storyboard` | Use ao planejar cenas e enquadramentos. |
+| `media-subtitles` | Use ao legendar e tornar mídia acessível. |
+| `media-thumbnail` | Use ao criar thumbnail/título para CTR. |
+
+## Internacionalização & L10n — `i18n-l10n` (16 skills)
+
+Tradução, locale, formatos, glossários e fluxo de localização.
+
+Agente: [`agents/i18n-l10n.md`](agents/i18n-l10n.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `i18n-date-number` | Use ao formatar por locale. |
+| `i18n-extraction` | Use ao extrair strings hardcoded. |
+| `i18n-icu-messages` | Use ao escrever mensagens ICU corretas. |
+| `i18n-key-strategy` | Use ao definir namespaces e chaves. |
+| `i18n-locale-fallback` | Use ao definir fallback e idioma padrão. |
+| `i18n-plural-gender` | Use ao modelar pluralização/gênero por locale. |
+| `i18n-rtl` | Use ao adaptar UI para RTL. |
+| `l10n-glossary` | Use ao manter consistência terminológica. |
+| `l10n-legal` | Use ao adaptar termos/políticas por região. |
+| `l10n-metrics` | Use ao medir qualidade e custo. |
+| `l10n-qa` | Use ao revisar tradução em contexto. |
+| `l10n-release` | Use ao coordenar lançamento multilíngue. |
+| `l10n-seo` | Use ao estruturar hreflang e URLs. |
+| `l10n-tone` | Use ao adaptar tom culturalmente. |
+| `l10n-translation-workflow` | Use ao definir fluxo com tradutores e revisão. |
+| `l10n-visual-qa` | Use ao checar truncamento/overflow. |
+
+## Acessibilidade (A11y) — `accessibility` (16 skills)
+
+WCAG, auditoria, ARIA, testes com leitores de tela e inclusão digital.
+
+Agente: [`agents/accessibility.md`](agents/accessibility.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `a11y-aria` | Use ao aplicar ARIA sem quebrar semântica. |
+| `a11y-audit` | Use ao auditar WCAG 2.2 com achados. |
+| `a11y-color-contrast` | Use ao garantir contraste AA/AAA. |
+| `a11y-design-review` | Use ao revisar design antes do build. |
+| `a11y-documents` | Use ao criar PDF/Docs acessíveis. |
+| `a11y-focus-management` | Use ao gerir foco em modais/rotas. |
+| `a11y-forms` | Use ao criar labels, erros e instruções. |
+| `a11y-inclusive-writing` | Use ao escrever texto claro e inclusivo. |
+| `a11y-keyboard` | Use ao garantir uso completo por teclado. |
+| `a11y-media-captions` | Use ao tornar áudio/vídeo acessível. |
+| `a11y-mobile` | Use ao revisar acessibilidade em apps móveis. |
+| `a11y-motion` | Use ao respeitar prefers-reduced-motion. |
+| `a11y-remediation-plan` | Use ao priorizar correções por impacto. |
+| `a11y-screen-reader` | Use ao testar com NVDA/VoiceOver. |
+| `a11y-statement` | Use ao publicar statement e canal de feedback. |
+| `a11y-testing-ci` | Use ao automatizar checagens de a11y. |
+
+## SEO & Crescimento Orgânico — `seo-growth` (16 skills)
+
+SEO técnico, on-page, conteúdo, links, SERP e medição.
+
+Agente: [`agents/seo-growth.md`](agents/seo-growth.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `seo-canonical` | Use ao resolver duplicidade e canonical. |
+| `seo-content-refresh` | Use ao recuperar páginas em queda. |
+| `seo-ecommerce` | Use ao otimizar categoria/PDP/filtros. |
+| `seo-internal-linking` | Use ao desenhar arquitetura de links internos. |
+| `seo-international` | Use ao estruturar hreflang e mercados. |
+| `seo-keyword-research` | Use ao mapear intenção e oportunidades de busca. |
+| `seo-link-earning` | Use ao planejar aquisição ética de links. |
+| `seo-local` | Use ao otimizar presença local (GBP, NAP). |
+| `seo-migration` | Use ao migrar site/URLs sem perder tráfego. |
+| `seo-on-page` | Use ao otimizar title, headings, conteúdo e links internos. |
+| `seo-reporting` | Use ao reportar performance orgânica. |
+| `seo-schema-markup` | Use ao implementar dados estruturados. |
+| `seo-search-console` | Use ao diagnosticar com GSC. |
+| `seo-serp-analysis` | Use ao analisar SERP e formato vencedor. |
+| `seo-technical-audit` | Use ao auditar crawl, indexação, CWV e arquitetura. |
+| `seo-topic-cluster` | Use ao estruturar pilar/cluster de conteúdo. |
+
+## E-mail Marketing — `email-marketing` (16 skills)
+
+Entregabilidade, campanhas, segmentação, automações e métricas.
+
+Agente: [`agents/email-marketing.md`](agents/email-marketing.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `email-ab-test` | Use ao testar assunto, oferta, horário. |
+| `email-abandoned-cart` | Use ao recuperar carrinho por e-mail. |
+| `email-authentication` | Use ao configurar SPF/DKIM/DMARC. |
+| `email-automation-flow` | Use ao criar automações de lifecycle. |
+| `email-campaign` | Use ao planejar e escrever campanha. |
+| `email-compliance` | Use ao respeitar opt-in/descadastro/LGPD. |
+| `email-copy` | Use ao escrever e-mails que convertem. |
+| `email-deliverability` | Use ao melhorar inbox placement e reputação. |
+| `email-list-hygiene` | Use ao limpar lista e reduzir bounce. |
+| `email-metrics` | Use ao analisar métricas e diagnosticar. |
+| `email-segmentation` | Use ao segmentar base por comportamento/perfil. |
+| `email-send-time` | Use ao definir cadência e horário. |
+| `email-template-design` | Use ao criar template reutilizável. |
+| `email-transactional` | Use ao desenhar e-mails transacionais. |
+| `email-welcome` | Use ao criar onboarding por e-mail. |
+| `email-winback` | Use ao reativar inativos. |
+
+## Redes Sociais — `social-media` (16 skills)
+
+Calendário, copy, comunidade, crise, creators e métricas.
+
+Agente: [`agents/social-media.md`](agents/social-media.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `social-analytics` | Use ao medir performance por canal. |
+| `social-brand-guidelines` | Use ao definir padrões visuais e de tom. |
+| `social-calendar` | Use ao planejar posts por semana/mês. |
+| `social-carousel` | Use ao estruturar carrossel educativo/marketing. |
+| `social-community-management` | Use ao responder e moderar comunidade. |
+| `social-copy` | Use ao escrever posts e hooks. |
+| `social-creator-brief` | Use ao briefar parceria com creator/UGC. |
+| `social-crisis` | Use ao responder crise em redes sociais. |
+| `social-customer-care` | Use ao atender clientes via redes. |
+| `social-experiment` | Use ao testar formatos e hipóteses. |
+| `social-hashtag` | Use ao definir estratégia de descoberta. |
+| `social-launch` | Use ao planejar lançamento em redes. |
+| `social-listening` | Use ao monitorar menções e sentimento. |
+| `social-paid-organic` | Use ao alinhar mídia paga e orgânico. |
+| `social-short-video` | Use ao roteirizar Reels/Shorts/TikTok. |
+| `social-strategy` | Use ao definir objetivos, canais e voz. |
+
+## Comunidade & DevRel — `community` (16 skills)
+
+Programa de comunidade, eventos, moderação, advocacy e feedback loop.
+
+Agente: [`agents/community.md`](agents/community.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `comm-advocacy` | Use ao ativar defensores da marca. |
+| `comm-champions` | Use ao criar programa de embaixadores. |
+| `comm-code-of-conduct` | Use ao criar código de conduta. |
+| `comm-content` | Use ao planejar conteúdo que engaja. |
+| `comm-crisis` | Use ao lidar com conflito/crise. |
+| `comm-devrel` | Use ao planejar ações de developer relations. |
+| `comm-engagement` | Use ao aumentar participação saudável. |
+| `comm-events` | Use ao planejar meetups/eventos. |
+| `comm-feedback-loop` | Use ao levar feedback da comunidade ao produto. |
+| `comm-metrics` | Use ao medir saúde da comunidade. |
+| `comm-moderation` | Use ao definir regras e moderação. |
+| `comm-onboarding` | Use ao receber e ativar novos membros. |
+| `comm-platform-choice` | Use ao escolher plataforma de comunidade. |
+| `comm-rituals` | Use ao criar rituais recorrentes. |
+| `comm-scaling` | Use ao escalar sem perder qualidade. |
+| `comm-strategy` | Use ao definir propósito e modelo de comunidade. |
+
+## No-code & Low-code — `no-code` (16 skills)
+
+Airtable, Notion, Zapier/Make, Apps Script e automações sem código.
+
+Agente: [`agents/no-code.md`](agents/no-code.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `nocode-access-control` | Use ao configurar permissões. |
+| `nocode-airtable-base` | Use ao modelar base no Airtable. |
+| `nocode-approval-flow` | Use ao automatizar aprovações. |
+| `nocode-apps-script` | Use ao automatizar Google Workspace com Apps Script. |
+| `nocode-chatbot` | Use ao montar chatbot simples. |
+| `nocode-dashboard` | Use ao montar dashboard sem código. |
+| `nocode-data-sync` | Use ao sincronizar dados entre ferramentas. |
+| `nocode-document-generation` | Use ao gerar docs/PDFs automaticamente. |
+| `nocode-forms` | Use ao criar formulários e fluxo de entrada. |
+| `nocode-governance` | Use ao evitar shadow IT e caos. |
+| `nocode-migration-to-code` | Use ao decidir migrar solução no-code para código. |
+| `nocode-mvp` | Use ao validar ideia com MVP no-code. |
+| `nocode-notion-system` | Use ao estruturar workspace no Notion. |
+| `nocode-tool-selection` | Use ao escolher ferramenta no-code adequada. |
+| `nocode-webhook-integration` | Use ao conectar ferramentas por webhook. |
+| `nocode-zapier-flow` | Use ao criar automação no-code. |
+
+## Planilhas Avançadas — `spreadsheets` (16 skills)
+
+Fórmulas, modelagem, dashboards, qualidade e automação em planilhas.
+
+Agente: [`agents/spreadsheets.md`](agents/spreadsheets.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `sheet-audit` | Use ao auditar erros e fórmulas. |
+| `sheet-automation-apps-script` | Use ao automatizar planilhas Google. |
+| `sheet-charts` | Use ao escolher e montar gráfico. |
+| `sheet-cleaning` | Use ao limpar e normalizar dados. |
+| `sheet-conditional-formatting` | Use ao destacar padrões e exceções. |
+| `sheet-dashboard` | Use ao criar dashboard em planilha. |
+| `sheet-data-validation` | Use ao criar validações e dropdowns. |
+| `sheet-documentation` | Use ao documentar premissas e uso. |
+| `sheet-formulas-advanced` | Use ao resolver problemas com fórmulas avançadas. |
+| `sheet-import-export` | Use ao importar/exportar CSV com segurança. |
+| `sheet-model-structure` | Use ao estruturar planilha (inputs/cálculos/outputs). |
+| `sheet-performance` | Use ao otimizar planilha lenta. |
+| `sheet-pivot-table` | Use ao analisar dados com pivô. |
+| `sheet-protection` | Use ao proteger células e abas. |
+| `sheet-reconciliation` | Use ao conciliar bases na planilha. |
+| `sheet-scenario` | Use ao criar cenários e what-if. |
+
+## Open Source — `open-source` (16 skills)
+
+Governança, contribuições, licenças, releases e comunidade de OSS.
+
+Agente: [`agents/open-source.md`](agents/open-source.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `oss-adoption` | Use ao aumentar adoção do projeto. |
+| `oss-badges-ci` | Use ao configurar CI e sinais de qualidade. |
+| `oss-cla-dco` | Use ao definir política de contribuição legal. |
+| `oss-code-of-conduct` | Use ao adotar código de conduta. |
+| `oss-community-health` | Use ao medir saúde do projeto. |
+| `oss-contributing` | Use ao criar CONTRIBUTING.md. |
+| `oss-docs-site` | Use ao estruturar documentação pública. |
+| `oss-governance` | Use ao definir modelo de governança. |
+| `oss-issue-triage` | Use ao organizar triagem de issues. |
+| `oss-license-choice` | Use ao escolher licença OSS. |
+| `oss-maintainer-guide` | Use ao definir rotina de mantenedor. |
+| `oss-migration-deprecation` | Use ao depreciar APIs/features. |
+| `oss-pr-review` | Use ao revisar PRs de comunidade. |
+| `oss-readme` | Use ao escrever README para open source. |
+| `oss-release` | Use ao planejar release e changelog. |
+| `oss-security-policy` | Use ao criar SECURITY.md e disclosure. |
+
+## Inovação & P&D — `innovation` (16 skills)
+
+Discovery técnico, protótipos, experimentos, patentes e gestão de P&D.
+
+Agente: [`agents/innovation.md`](agents/innovation.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `innov-business-case` | Use ao montar caso de negócio. |
+| `innov-discovery` | Use ao explorar problema e oportunidade. |
+| `innov-experiment` | Use ao rodar experimento com hipótese. |
+| `innov-ideation` | Use ao gerar e selecionar ideias. |
+| `innov-ip` | Use ao identificar o que documentar para IP. |
+| `innov-kill-criteria` | Use ao definir quando parar. |
+| `innov-learning-log` | Use ao registrar aprendizados. |
+| `innov-mvp` | Use ao definir MVP para aprendizado. |
+| `innov-partnership` | Use ao avaliar parceria com startup/uni. |
+| `innov-pilot` | Use ao planejar piloto com cliente/área. |
+| `innov-poc` | Use ao planejar prova de conceito. |
+| `innov-portfolio` | Use ao gerir apostas de inovação. |
+| `innov-problem-framing` | Use ao definir problema com evidência. |
+| `innov-prototype` | Use ao definir protótipo rápido. |
+| `innov-scale-up` | Use ao levar piloto para produção. |
+| `innov-tech-scouting` | Use ao mapear tecnologias emergentes. |
+
+## Game Dev — `game-dev` (16 skills)
+
+Game design, loops, economia, live ops, QA e publicação de jogos.
+
+Agente: [`agents/game-dev.md`](agents/game-dev.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `game-balancing` | Use ao balancear dificuldade e itens. |
+| `game-core-loop` | Use ao definir loop principal do jogo. |
+| `game-economy` | Use ao balancear economia e sinks/sources. |
+| `game-level-design` | Use ao planejar níveis e ritmo. |
+| `game-liveops` | Use ao planejar eventos e operação ao vivo. |
+| `game-monetization` | Use ao desenhar monetização sem dark patterns. |
+| `game-multiplayer` | Use ao planejar arquitetura multiplayer. |
+| `game-narrative` | Use ao estruturar narrativa e quests. |
+| `game-onboarding` | Use ao desenhar tutorial/FTUE. |
+| `game-performance` | Use ao otimizar FPS/memória/loading. |
+| `game-playtest` | Use ao conduzir playtest e coletar feedback. |
+| `game-progression` | Use ao desenhar progressão e recompensas. |
+| `game-publishing` | Use ao preparar publicação em lojas/plataformas. |
+| `game-qa` | Use ao planejar testes de jogo. |
+| `game-telemetry` | Use ao definir eventos e métricas. |
+| `game-ui-ux` | Use ao desenhar HUD e menus. |
+
+## Embedded & IoT — `embedded-iot` (16 skills)
+
+Firmware, dispositivos, conectividade, OTA, telemetria e segurança IoT.
+
+Agente: [`agents/embedded-iot.md`](agents/embedded-iot.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `iot-architecture` | Use ao desenhar arquitetura de dispositivo e nuvem. |
+| `iot-compliance-radio` | Use ao levantar requisitos de certificação. |
+| `iot-connectivity` | Use ao escolher MQTT/HTTP/BLE/LoRa. |
+| `iot-device-provisioning` | Use ao provisionar identidade e credenciais. |
+| `iot-diagnostics` | Use ao depurar device em campo. |
+| `iot-digital-twin` | Use ao modelar gêmeo digital. |
+| `iot-edge-processing` | Use ao decidir edge vs cloud. |
+| `iot-firmware-structure` | Use ao organizar firmware e módulos. |
+| `iot-fleet-management` | Use ao gerir dispositivos em escala. |
+| `iot-incident-device` | Use ao responder falha generalizada em devices. |
+| `iot-manufacturing-test` | Use ao definir testes de fábrica. |
+| `iot-ota-update` | Use ao projetar atualização OTA segura. |
+| `iot-power-management` | Use ao otimizar consumo/bateria. |
+| `iot-protocols` | Use ao escolher formato/padrão de mensagem. |
+| `iot-security` | Use ao endurecer dispositivo e comunicação. |
+| `iot-telemetry` | Use ao definir métricas e eventos de device. |
+
+## Blockchain & Web3 — `blockchain` (16 skills)
+
+Smart contracts, wallets, segurança on-chain, tokens e auditoria.
+
+Agente: [`agents/blockchain.md`](agents/blockchain.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `web3-audit-checklist` | Use ao preparar auditoria de contrato. |
+| `web3-compliance` | Use ao levantar riscos regulatórios básicos. |
+| `web3-contract-testing` | Use ao testar contratos com unit/fuzz/invariant. |
+| `web3-deploy-upgrade` | Use ao planejar deploy e upgrade (proxy). |
+| `web3-frontend-dapp` | Use ao construir UX de dApp. |
+| `web3-gas-optimization` | Use ao reduzir custo de gas. |
+| `web3-incident-response` | Use ao responder exploit/incidente. |
+| `web3-indexing` | Use ao indexar eventos (subgraph/indexer). |
+| `web3-key-management` | Use ao gerir chaves/custódia. |
+| `web3-monitoring` | Use ao monitorar contratos e transações. |
+| `web3-nft` | Use ao implementar mint/metadata/royalties. |
+| `web3-oracle` | Use ao integrar dados off-chain com segurança. |
+| `web3-smart-contract-design` | Use ao projetar contrato: estados, funções, eventos. |
+| `web3-solidity-security` | Use ao revisar vulnerabilidades comuns. |
+| `web3-token-design` | Use ao desenhar tokenomics e mecanismo. |
+| `web3-wallet-integration` | Use ao integrar wallets e assinatura. |
+
+## Setor Público & GovTech — `public-sector` (16 skills)
+
+Processos, licitações, transparência, serviços digitais e conformidade pública.
+
+Agente: [`agents/public-sector.md`](agents/public-sector.md) — `mode: all`, carrega só as skills deste pack.
+
+| Skill | Descrição |
+|---|---|
+| `gov-accessibility` | Use ao garantir acessibilidade e inclusão. |
+| `gov-bidding-rfp` | Use ao estruturar TR/RFP (operacional). |
+| `gov-crisis-comms` | Use ao comunicar crise pública. |
+| `gov-digital-identity` | Use ao desenhar autenticação de cidadão. |
+| `gov-digital-service` | Use ao desenhar serviço digital público. |
+| `gov-forms` | Use ao desenhar formulários claros. |
+| `gov-kpi` | Use ao medir qualidade de serviço. |
+| `gov-open-data` | Use ao publicar dados abertos com qualidade. |
+| `gov-plain-language` | Use ao escrever comunicação pública clara. |
+| `gov-privacy` | Use ao tratar dados pessoais em órgãos. |
+| `gov-process-mapping` | Use ao mapear processo administrativo. |
+| `gov-procurement` | Use ao organizar processo de compra pública. |
+| `gov-project-governance` | Use ao governar projeto com stakeholders. |
+| `gov-security-baseline` | Use ao definir controles mínimos. |
+| `gov-service-desk` | Use ao estruturar ouvidoria/atendimento. |
+| `gov-transparency` | Use ao estruturar portal de transparência. |

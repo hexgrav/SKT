@@ -1,4 +1,4 @@
-# Perfil dev - edite ou crie novos arquivos .txt nesta pasta
+# Perfil dev - engenharia e plataforma
 core
 architecture-code
 dev-misc
@@ -10,3 +10,14 @@ security
 ai
 data-analytics
 mobile-cli
+cloud
+databases
+data-engineering
+mlops
+sre
+platform-eng
+networking
+observability
+messaging
+identity-iam
+open-source

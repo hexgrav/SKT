@@ -2,6 +2,15 @@
 
 Histórico de versões do kore-skills. Datas em horário de Brasília (UTC-3).
 
+## [0.4.0] — 2026-12-17
+
+### Adicionado
+- Escala para **60 packs / 60 agentes / 1001 skills** (alvo 60 agentes e 1000+ skills).
+- 40 novos packs: cloud, databases, data-engineering, mlops, sre, platform-eng, networking, observability, messaging, identity-iam, compliance, legal, finance, sales, marketing, content, support-cx, hr, operations, ecommerce, payments, education, healthcare-ops, real-estate, logistics, media, i18n-l10n, accessibility, seo-growth, email-marketing, social-media, community, no-code, spreadsheets, open-source, innovation, game-dev, embedded-iot, blockchain, public-sector.
+- 640 novas skills (16 por novo pack) cobrindo os domínios acima; 361 skills originais preservadas.
+- 40 novos agentes (um por novo pack), com prompt e permissões restritas ao pack.
+- Perfis novos: `ops`, `data`, `growth`; perfis `dev` e `negocios` ampliados; `full` agora com 60 packs.
+
 ## [0.3.0] — 2026-12-17
 
 ### Adicionado
