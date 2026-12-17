@@ -1,0 +1,30 @@
+# Changelog
+
+Histórico de versões do kore-skills. Datas em horário de Brasília (UTC-3).
+
+## [0.3.0] — 2026-12-17
+
+### Adicionado
+- `scripts/build-agents.mjs` agora também gera o `AGENTS.md` — índice dos 20 agentes (nome, pack, skills liberadas, quando usar) e regras para quem edita o repositório.
+- `docs/guia.md` — guia completo: conceitos, carregamento no OpenCode, permissões, uso por projeto, manutenção, teste seguro e solução de problemas.
+- `examples/opencode.projeto.jsonc` — exemplo de config de projeto somando packs.
+- `CHANGELOG.md`, seção "Documentação" e "Problemas comuns" no README.
+
+## [0.2.0] — 2026-12-17
+
+### Adicionado
+- 20 agentes, um por pack (`agents/<pack>.md`): `mode: all` (principal ou subagente), system prompt próprio e permissão de skill restrita ao pack (`deny *` + `allow` por skill).
+- Sincronia automática dos agentes em `~/.config/opencode/agents/` pelo `use-skills`: instala os packs ativos, remove os inativos, preserva agentes de outros nomes.
+- Comando `use-skills sync`; opção `--agents-dir`; `status` lista os agentes instalados e avisa sobre sincronia pendente.
+- Coluna "Agente" na tabela de packs, seção "Agentes" no README e linha do agente em cada pack do `CATALOG.md`.
+- `scripts/build-agents.mjs` (dados editoriais dos agentes → `agents/*.md`).
+
+## [0.1.0] — 2026-12-17
+
+### Adicionado
+- Biblioteca com 361 skills em 20 packs (`packs/<pack>/<skill>/SKILL.md`).
+- Seleção pela chave `skills` do `opencode.json`; pasta padrão `~/.config/opencode/skills` esvaziada.
+- `scripts/use-skills.mjs` + `use-skills.cmd` (`list`, `status`, `use`, `add`, `remove`, `profile`, `on`, `off`), com backup `opencode.json.bak` e preservação do resto da config.
+- Perfis `full` (361), `dev` (221), `core` (26), `personas` (59), `negocios` (131).
+- `scripts/build-catalog.mjs` + `CATALOG.md`; `README.md`; `packs.json`.
+- Publicação: repositório privado `kore-skills` e depois `SKT` (público).

@@ -5,19 +5,36 @@ Cada pack é uma pasta em `packs/`; cada skill é um `SKILL.md` com frontmatter 
 
 > As personas são fictícias e as skills não substituem profissionais especializados (advogado, médico, contador etc.).
 
+## Documentação
+
+| Documento | O que traz |
+|---|---|
+| [docs/guia.md](docs/guia.md) | Guia completo: conceitos, como o OpenCode carrega skills e agentes, permissões, manutenção, teste seguro e solução de problemas |
+| [AGENTS.md](AGENTS.md) | Índice gerado dos 20 agentes: nome, pack, skills liberadas e quando usar |
+| [CATALOG.md](CATALOG.md) | Catálogo gerado das 361 skills com descrição, agrupadas por pack |
+| [CHANGELOG.md](CHANGELOG.md) | Histórico de versões |
+| [examples/opencode.projeto.jsonc](examples/opencode.projeto.jsonc) | Exemplo de config de projeto somando packs |
+
+Requisitos: OpenCode V2 e Node (só para os scripts; sem dependências externas).
+
 ## Estrutura
 
 ```
 kore-skills/
-  packs/<pack>/<skill-id>/SKILL.md
-  agents/<pack>.md               # 1 agente por pack (mode: all)
-  profiles/<perfil>.txt          # listas de packs (um por linha, # comenta)
-  packs.json                     # título e descrição de cada pack
-  CATALOG.md                     # índice de todas as skills com descrição
-  scripts/use-skills.mjs         # seleciona packs, edita o opencode.json e instala os agentes
-  scripts/build-catalog.mjs      # regenera o CATALOG.md
-  scripts/build-agents.mjs       # regenera os agentes a partir dos dados editoriais
-  use-skills.cmd                 # atalho para Windows
+  packs/<pack>/<skill-id>/SKILL.md   # 361 skills em 20 packs
+  agents/<pack>.md                   # 20 agentes (1 por pack, mode: all)
+  profiles/<perfil>.txt              # listas de packs (um por linha, # comenta)
+  packs.json                         # título e descrição de cada pack
+  docs/guia.md                       # guia completo
+  examples/opencode.projeto.jsonc    # exemplo de config de projeto
+  scripts/use-skills.mjs             # seleciona packs, edita o opencode.json e instala os agentes
+  scripts/build-agents.mjs           # regenera agents/*.md e AGENTS.md
+  scripts/build-catalog.mjs          # regenera o CATALOG.md
+  AGENTS.md                          # índice dos agentes (gerado — não editar à mão)
+  CATALOG.md                         # catálogo das skills (gerado — não editar à mão)
+  CHANGELOG.md                       # histórico de versões
+  README.md                          # visão geral (este arquivo)
+  use-skills.cmd                     # atalho para Windows
 ```
 
 O OpenCode continua lendo `~/.config/opencode/skills`, mas ela foi esvaziada: todas as skills moram aqui e entram pela chave `skills` de `~/.config/opencode/opencode.json` (caminhos `~/kore-skills/packs/<pack>`, uma fonte local oficial do OpenCode).
@@ -54,7 +71,7 @@ Crie um perfil novo com um arquivo `profiles/nome.txt` listando os packs (um por
 
 ## Agentes — 1 por pack
 
-Cada pack tem um agente homônimo em `agents/<pack>.md` (ex.: `agents/frontend.md` → agente `frontend`). O agente tem system prompt próprio do domínio, `mode: all` (pode ser escolhido como agente principal **ou** chamado como subagente) e permissão de skills restrita: só as skills daquele pack ficam liberadas para ele.
+Cada pack tem um agente homônimo em `agents/<pack>.md` (ex.: `agents/frontend.md` → agente `frontend`). O agente tem system prompt próprio do domínio, `mode: all` (pode ser escolhido como agente principal **ou** chamado como subagente) e permissão de skills restrita: só as skills daquele pack ficam liberadas para ele. O catálogo gerado dos agentes (nome, pack, skills liberadas, quando usar) está em [AGENTS.md](AGENTS.md).
 
 O `use-skills` mantém `~/.config/opencode/agents/` em sincronia com a seleção:
 
@@ -67,7 +84,7 @@ Na prática: com o perfil `dev` ativo, aparecem os 11 agentes dos packs de dev; 
 Para editar um agente, mude os dados editoriais em `scripts/build-agents.mjs` (papel, foco, entregável, regras) e rode:
 
 ```powershell
-node scripts/build-agents.mjs     # regenera agents/*.md (permissões e lista de skills saem dos packs)
+node scripts/build-agents.mjs     # regenera agents/*.md e AGENTS.md (permissões e skills saem dos packs)
 .\use-skills.cmd sync             # reinstala os agentes dos packs ativos
 ```
 
@@ -81,7 +98,7 @@ Em qualquer projeto, crie/edite o `opencode.json` (ou `opencode.jsonc`) na raiz 
 }
 ```
 
-Sugestão: deixe o global enxuto (ex.: `core` ou `off`) e some por projeto os packs úteis.
+Veja também [examples/opencode.projeto.jsonc](examples/opencode.projeto.jsonc). Packs adicionados só no projeto somam **skills** naquele projeto; os **agentes** vêm da seleção global (ou de `.opencode/agents/` no próprio projeto). Sugestão: deixe o global enxuto (ex.: `core` ou `off`) e some por projeto os packs úteis.
 
 ## Packs
 
@@ -109,11 +126,24 @@ Sugestão: deixe o global enxuto (ex.: `core` ou `off`) e some por projeto os pa
 
 O nome do agente é sempre o nome do pack (`agents/<pack>.md`). Veja todas as skills com descrição em [CATALOG.md](CATALOG.md).
 
-## Adicionar ou editar skills
+## Manutenção
 
 - Edite `packs/<pack>/<id>/SKILL.md` direto no repo — o OpenCode lê o mesmo arquivo.
-- Skill nova: crie a pasta em `packs/<pack>/` com um `SKILL.md` (frontmatter com `name` e `description`). Se criar um pack novo, registre em `packs.json`, acrescente os dados do agente em `scripts/build-agents.mjs`, o nome no `profiles/full.txt` e rode `node scripts/build-agents.mjs`.
-- Depois de mudanças, rode `node scripts/build-catalog.mjs` para atualizar o `CATALOG.md`.
+- Skill nova: crie a pasta em `packs/<pack>/` com um `SKILL.md` (frontmatter com `name` e `description`). Se criar um pack novo, registre em `packs.json`, acrescente os dados do agente em `scripts/build-agents.mjs`, o nome no `profiles/full.txt` e rode os passos abaixo.
+- Agente: edite os dados editoriais em `scripts/build-agents.mjs`.
+- Depois de qualquer mudança, rode `node scripts/build-agents.mjs` (atualiza `agents/*.md` e `AGENTS.md`), `node scripts/build-catalog.mjs` (atualiza o `CATALOG.md`) e `.\use-skills.cmd sync` para reinstalar os agentes dos packs ativos.
+- Passo a passo completo (criar pack, perfil, testar sem medo): [docs/guia.md](docs/guia.md).
+
+## Problemas comuns
+
+| Sintoma | O que fazer |
+|---|---|
+| Skill ou agente novo não aparece | `.\use-skills.cmd status` e abra uma **nova sessão** do OpenCode |
+| Pack ativo sem agente instalado | `.\use-skills.cmd sync` |
+| Quer testar sem mexer na config real | use `--config` e `--agents-dir` ([como testar](docs/guia.md#testar-com-segurança)) |
+| `opencode.json` quebrou | o script valida antes de gravar; restaure `opencode.json.bak` |
+
+Mais casos em [docs/guia.md](docs/guia.md#solução-de-problemas).
 
 ## Git
 
@@ -124,3 +154,6 @@ git add -A
 git commit -m "descricao da mudanca"
 git push
 ```
+
+- `origin` → https://github.com/hexgrav/SKT
+- `kore-skills` → https://github.com/hexgrav/kore-skills (cópia privada anterior)

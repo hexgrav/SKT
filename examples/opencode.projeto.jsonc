@@ -1,0 +1,12 @@
+// Exemplo de opencode.jsonc na raiz de um projeto.
+// As listas de "skills" de todos os configs (global + projeto) são somadas.
+// Packs daqui adicionam só skills; os agentes disponíveis vêm da seleção global
+// (ou de arquivos em .opencode/agents/ do próprio projeto).
+// Para salvar como opencode.json, remova os comentários.
+{
+  "$schema": "https://opencode.ai/config.json",
+  "skills": [
+    "~/kore-skills/packs/backend",
+    "~/kore-skills/packs/data-analytics"
+  ]
+}

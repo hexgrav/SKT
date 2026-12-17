@@ -390,4 +390,44 @@ for (const pack of packs) {
   fs.writeFileSync(path.join(AGENTS_DIR, pack + ".md"), render(pack), "utf8");
   n++;
 }
-console.log(JSON.stringify({ agents: n, dir: AGENTS_DIR }));
+// AGENTS.md: indice dos agentes + regras do repositorio (para humanos e para agentes de codigo)
+const rows = [...packs].sort().map((pack) => {
+  const m = meta[pack];
+  const d = DATA[pack];
+  return "| [`" + pack + "`](agents/" + pack + ".md) | " + m.title + " | " + listSkills(pack).length + " | " + d.desc + " |";
+});
+const doc = [
+  "# Agentes do kore-skills",
+  "",
+  "Gerado por `node scripts/build-agents.mjs`. Não edite à mão.",
+  "",
+  "**" + n + " agentes, um por pack**, em `agents/<pack>.md` — o ID no OpenCode é o nome do arquivo. Todos usam `mode: all` (podem ser agente principal ou subagente) e só podem carregar as skills do próprio pack.",
+  "",
+  "## Índice",
+  "",
+  "| Agente | Pack | Skills liberadas | Quando usar |",
+  "|---|---|---:|---|",
+  ...rows,
+  "",
+  "## Como usar",
+  "",
+  "- **Agente principal:** escolha pelo nome do pack no seletor de agente da sessão (ex.: `frontend`).",
+  "- **Subagente:** peça ao agente principal para delegar a ele (ex.: \"chame o agente `backend` para revisar esta API\").",
+  "- Os agentes dos packs ativos são copiados para `~/.config/opencode/agents/<pack>.md` pelo `use-skills`; packs inativos têm o agente removido de lá.",
+  "- Guia completo: [docs/guia.md](docs/guia.md). Visão geral: [README.md](README.md).",
+  "",
+  "## O que há em cada arquivo de agente",
+  "",
+  "- **Frontmatter:** `description` (quando usar — também serve para rotear subagentes), `mode: all` e `permissions`: `deny` em `skill *` seguido de `allow` para cada skill do pack.",
+  "- **Corpo:** system prompt em pt-BR — papel, quando atuar, como trabalhar, entregável, lista das skills do pack e limites (só carrega skills deste pack; fora do domínio, recomenda o pack adequado).",
+  "- **Marca:** `<!-- kore-skills:agent pack=<pack> -->` no fim, usada pelo `use-skills` para reconhecer os arquivos que gerencia.",
+  "",
+  "## Regras para quem edita este repositório",
+  "",
+  "- Fontes da verdade: `packs/`, `packs.json`, `profiles/`, `scripts/build-agents.mjs` e `scripts/use-skills.mjs`.",
+  "- **Não edite à mão** `agents/*.md`, `AGENTS.md` nem `CATALOG.md`: edite as fontes e rode os scripts.",
+  "- Depois de mudar: `node scripts/build-agents.mjs`, `node scripts/build-catalog.mjs` e `.\\use-skills.cmd sync`.",
+  ""
+].join("\n");
+fs.writeFileSync(path.join(REPO, "AGENTS.md"), doc, "utf8");
+console.log(JSON.stringify({ agents: n, agentsDir: AGENTS_DIR, index: "AGENTS.md" }));
