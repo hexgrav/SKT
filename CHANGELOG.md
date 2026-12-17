@@ -2,6 +2,14 @@
 
 Histórico de versões do kore-skills. Datas em horário de Brasília (UTC-3).
 
+## [0.4.1] — 2026-12-17
+
+### Adicionado
+- `LICENSE` (MIT, Copyright (c) 2026 Lucas Martins / hexgrav).
+- README reescrito e detalhado: visão geral, para que serve, como funciona, mapa dos 60 packs (o que cada um cobre), perfis com composição, uso passo a passo, estrutura, manutenção, solução de problemas e seção completa de licença/direitos/responsabilidades.
+- `docs/guia.md` atualizado (8 perfis, tabela de perfis, seção de licença e direitos).
+- Formatação visual reforçada (títulos, tabelas, badges, blocos de destaque) para leitura rápida.
+
 ## [0.4.0] — 2026-12-17
 
 ### Adicionado

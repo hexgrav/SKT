@@ -6,7 +6,7 @@ Guia completo da biblioteca: conceitos, como o OpenCode carrega skills e agentes
 
 - **1001 skills** organizadas em **60 packs** (pastas em `packs/`).
 - **60 agentes**, um por pack (arquivos em `agents/`).
-- **5 perfis** prontos em `profiles/`: `full`, `dev`, `core`, `personas`, `negocios`.
+- **8 perfis** prontos em `profiles/`: `full`, `dev`, `ops`, `data`, `negocios`, `growth`, `core`, `personas`.
 - Tudo versionado em Git e publicado em https://github.com/hexgrav/SKT.
 
 O repositório é a fonte da verdade. A **seleção** mora em dois lugares que o `use-skills` mantém juntos:
@@ -107,6 +107,19 @@ Opções:
 - **Como subagente:** peça ao agente principal para delegar (ex.: "chame o agente `backend` para revisar esta API").
 
 Com o perfil `full` os 60 agentes ficam disponíveis; com `dev`, os agentes dos packs de engenharia/plataforma; com `off`, nenhum. A lista completa (nome, pack, skills liberadas, quando usar) está em [AGENTS.md](../AGENTS.md).
+
+## Perfis
+
+| Perfil | Packs | Skills | Foco |
+|---|---:|---:|---|
+| `full` | 60 | 1001 | Tudo ligado |
+| `core` | 1 | 26 | Só o essencial |
+| `dev` | 22 | 531 | Engenharia ponta a ponta |
+| `ops` | 11 | 194 | Infra/SRE/segurança/compliance |
+| `data` | 8 | 143 | Dados/ML/analytics |
+| `negocios` | 17 | 262 | Produto, negócio, operações e áreas corporativas |
+| `growth` | 10 | 172 | Marketing, SEO, social, conteúdo |
+| `personas` | 2 | 59 | Core + personas executivas |
 
 ## Por projeto
 
@@ -215,3 +228,15 @@ git push
 - A autenticação usa a credencial do GitHub guardada no Gerenciador de Credenciais do Windows (GCM) — nenhum token mora no repositório.
 
 Histórico de versões: [CHANGELOG.md](../CHANGELOG.md).
+
+## Licença e direitos
+
+- **Licença:** MIT — ver [LICENSE](../LICENSE). Copyright (c) 2026 Lucas Martins (hexgrav).
+- **Uso:** pode usar, copiar, modificar e distribuir mantendo o aviso de copyright e a licença.
+- **Sem garantia:** conteúdo fornecido "AS IS", sem garantias.
+- **Não é aconselhamento profissional:** skills de jurídico, finanças, saúde, compliance, segurança etc. são apoio/procedimento e **não substituem** profissional habilitado.
+- **Personas fictícias:** as personas são fictícias.
+- **Marcas de terceiros:** nomes como OpenCode, AWS, GCP, Azure, Kafka, GitHub etc. pertencem aos seus donos; sem afiliação.
+- **Privacidade:** nunca coloque credenciais ou dados sensíveis em skills/packs.
+
+Para detalhes completos, veja a seção "Licença e direitos" no [README](../README.md).
