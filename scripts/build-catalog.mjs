@@ -22,7 +22,7 @@ for (const [pack, m] of Object.entries(meta)) {
   const ids = fs.readdirSync(dir, { withFileTypes: true }).filter((d) => d.isDirectory() && fs.existsSync(path.join(dir, d.name, "SKILL.md"))).map((d) => d.name).sort();
   const rows = ids.map((id) => { const i = readInfo(path.join(dir, id, "SKILL.md")); return "| \`" + id + "\` | " + (i.description || "—").replace(/\|/g, "\\|") + " |"; });
   total += ids.length;
-  sections.push("## " + m.title + " — \`" + pack + "\` (" + ids.length + " skills)\n\n" + m.description + "\n\n| Skill | Descrição |\n|---|---|\n" + rows.join("\n") + "\n");
+  sections.push("## " + m.title + " — \`" + pack + "\` (" + ids.length + " skills)\n\n" + m.description + "\n\nAgente: [\`agents/" + pack + ".md\`](agents/" + pack + ".md) — \`mode: all\`, carrega só as skills deste pack.\n\n| Skill | Descrição |\n|---|---|\n" + rows.join("\n") + "\n");
 }
 const header = ["# Catálogo de skills", "", "Gerado por \`node scripts/build-catalog.mjs\`. Não edite à mão.", "", "Total: **" + total + " skills** em " + packCount + " packs.", ""].join("\n");
 fs.writeFileSync(path.join(REPO, "CATALOG.md"), header + "\n" + sections.join("\n"), "utf8");

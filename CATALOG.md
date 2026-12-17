@@ -8,6 +8,8 @@ Total: **361 skills** em 20 packs.
 
 As 26 skills originais do Kore: revisão de código, testes, segurança, arquitetura, CI/CD, MCP e fluxo de trabalho.
 
+Agente: [`agents/core.md`](agents/core.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `accessibility-review` | Revisa acessibilidade de interfaces e conteúdo. Use em UI web, componentes, formulários, navegação por teclado e auditorias a11y. |
@@ -40,6 +42,8 @@ As 26 skills originais do Kore: revisão de código, testes, segurança, arquite
 ## Frontend & UI — `frontend` (29 skills)
 
 Componentes, estado, CSS, responsividade, SEO, performance web, PWA e landing pages.
+
+Agente: [`agents/frontend.md`](agents/frontend.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -76,6 +80,8 @@ Componentes, estado, CSS, responsividade, SEO, performance web, PWA e landing pa
 ## Backend & Dados — `backend` (32 skills)
 
 APIs, bancos, cache, filas, autenticação, webhooks, pagamentos, e-mails e multi-tenant.
+
+Agente: [`agents/backend.md`](agents/backend.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -116,6 +122,8 @@ APIs, bancos, cache, filas, autenticação, webhooks, pagamentos, e-mails e mult
 
 Docker, Kubernetes, Terraform, nginx, TLS, backup, monitoramento, deploy, releases e Git.
 
+Agente: [`agents/devops.md`](agents/devops.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `backup-restore-drill` | Use ao planejar backup e testar restauração: RPO/RTO, frequência, verificação e documentação. |
@@ -147,6 +155,8 @@ Docker, Kubernetes, Terraform, nginx, TLS, backup, monitoramento, deploy, releas
 
 Planos de teste, contratos, carga, caos, fuzz, E2E, bug reports e triagem de flakes.
 
+Agente: [`agents/testing.md`](agents/testing.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `api-test-suite-design` | Use ao criar testes de API: casos felizes e de erro, contrato, auth e automação. |
@@ -169,6 +179,8 @@ Planos de teste, contratos, carga, caos, fuzz, E2E, bug reports e triagem de fla
 
 STRIDE, segredos, LGPD, CSP, uploads, SSRF, sessões, SBOM e resposta a incidentes.
 
+Agente: [`agents/security.md`](agents/security.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `consent-tracking-design` | Use ao implementar consentimento: banner, categorias, registro, bloqueio antes do opt-in. |
@@ -189,6 +201,8 @@ STRIDE, segredos, LGPD, CSP, uploads, SSRF, sessões, SBOM e resposta a incident
 ## IA & LLMs — `ai` (19 skills)
 
 Prompts, RAG, embeddings, guardrails, avaliação, custo, agentes, OCR e parsing de documentos.
+
+Agente: [`agents/ai.md`](agents/ai.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -215,6 +229,8 @@ Prompts, RAG, embeddings, guardrails, avaliação, custo, agentes, OCR e parsing
 ## Produto & Projetos — `product` (22 skills)
 
 PRD, roadmap, MVP, discovery, OKR, métricas, riscos, kickoff e mudança de escopo.
+
+Agente: [`agents/product.md`](agents/product.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -245,6 +261,8 @@ PRD, roadmap, MVP, discovery, OKR, métricas, riscos, kickoff e mudança de esco
 
 README, guias, tutoriais, propostas, e-mails, estilo, glossário e revisão de texto.
 
+Agente: [`agents/docs.md`](agents/docs.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `api-reference-writing` | Use ao escrever referência de API: endpoints, parâmetros, exemplos, erros e limites. |
@@ -271,6 +289,8 @@ README, guias, tutoriais, propostas, e-mails, estilo, glossário e revisão de t
 
 Pesquisa, fluxos, wireframes, tokens, tipografia, marca, crítica de design e handoff.
 
+Agente: [`agents/design.md`](agents/design.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `brand-style-guide` | Use ao documentar identidade visual: logo, cores, fontes, usos e arquivos. |
@@ -292,6 +312,8 @@ Pesquisa, fluxos, wireframes, tokens, tipografia, marca, crítica de design e ha
 
 Arquitetura de app, offline, lojas, push, Electron, CLI, extensões de navegador e atalhos.
 
+Agente: [`agents/mobile-cli.md`](agents/mobile-cli.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `app-store-release-checklist` | Use antes de publicar em App Store ou Play Store: metadados, build, permissões, privacidade e revisão. |
@@ -310,6 +332,8 @@ Arquitetura de app, offline, lojas, push, Electron, CLI, extensões de navegador
 ## Automação & Rotinas — `automation` (16 skills)
 
 n8n, e-mail, agenda, planilhas, relatórios, scraping, RSS, watchlist de preços e organização de arquivos.
+
+Agente: [`agents/automation.md`](agents/automation.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -334,6 +358,8 @@ n8n, e-mail, agenda, planilhas, relatórios, scraping, RSS, watchlist de preços
 
 Canvas, SWOT, mercado, funil de vendas, fornecedores, contratos, orçamento, caixa e KPIs.
 
+Agente: [`agents/business.md`](agents/business.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `budget-planning` | Use ao montar orçamento: receitas, despesas, premissas, reserva e acompanhamento. |
@@ -355,6 +381,8 @@ Canvas, SWOT, mercado, funil de vendas, fornecedores, contratos, orçamento, cai
 
 Literatura, verificação de fontes, citações, tech radar, comparação de ferramentas, spikes e aprendizado.
 
+Agente: [`agents/research.md`](agents/research.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `academic-paper-summary` | Use ao resumir paper: problema, método, dados, resultados, limitações e implicações. |
@@ -372,6 +400,8 @@ Literatura, verificação de fontes, citações, tech radar, comparação de fer
 
 Revisão semanal, planejamento diário, inbox zero, notas, metas, currículo, entrevista e negociação.
 
+Agente: [`agents/career.md`](agents/career.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `daily-planning` | Use ao planejar o dia: prioridades, blocos de tempo, energia e imprevistos. |
@@ -388,6 +418,8 @@ Revisão semanal, planejamento diário, inbox zero, notas, metas, currículo, en
 ## Utilidades de Dev — `dev-misc` (18 skills)
 
 Regex, datas e fusos, encoding, JSON Schema, YAML, Markdown, Git, imagens, PDF, QR codes e mapas.
+
+Agente: [`agents/dev-misc.md`](agents/dev-misc.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -414,6 +446,8 @@ Regex, datas e fusos, encoding, JSON Schema, YAML, Markdown, Git, imagens, PDF, 
 
 Definição de KPI, coortes, funil, testes A/B, estatística, visualização, SQL, ETL e séries temporais.
 
+Agente: [`agents/data-analytics.md`](agents/data-analytics.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `ab-test-design` | Use ao planejar teste A/B: hipótese, métrica, amostra, duração e decisão. |
@@ -439,6 +473,8 @@ Definição de KPI, coortes, funil, testes A/B, estatística, visualização, SQ
 
 DDD, design de sistemas, escala, API gateway, transações, concorrência, estimativas e DevTools.
 
+Agente: [`agents/architecture-code.md`](agents/architecture-code.md) — `mode: all`, carrega só as skills deste pack.
+
 | Skill | Descrição |
 |---|---|
 | `api-gateway-design` | Use ao projetar gateway ou BFF: roteamento, autenticação, agregação, cache e limites. |
@@ -459,6 +495,8 @@ DDD, design de sistemas, escala, API gateway, transações, concorrência, estim
 ## Personas & Conselho — `personas` (33 skills)
 
 32 personas executivas fictícias com voz própria + a skill conselho-executivo para debates multi-persona.
+
+Agente: [`agents/personas.md`](agents/personas.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
@@ -499,6 +537,8 @@ DDD, design de sistemas, escala, API gateway, transações, concorrência, estim
 ## Menocare — `menocare` (2 skills)
 
 Takedown da marca Menocare: dossiê, denúncias e takedown em massa.
+
+Agente: [`agents/menocare.md`](agents/menocare.md) — `mode: all`, carrega só as skills deste pack.
 
 | Skill | Descrição |
 |---|---|
